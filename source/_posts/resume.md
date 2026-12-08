@@ -10,6 +10,10 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 
 Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly Community Lead / Community & Marketing roles in tech.
 
+**At a glance:** 100+ events/year · 3,000+ attendees · 200+ partner communities (MeetUGo) · 300+ members, Social Innovation Lab 8th Cohort 2024 (115B Lab) · Founder, 021UP.Org · n8n + generative AI automation, iThome Ironman 2025 (30 days)
+
+**Contact:** Ho Chi Minh City, Vietnam · huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/) · [Portfolio](https://huanry.github.io/portfolio/)
+
 <!--more-->
 
 **Experience in different areas**
@@ -17,7 +21,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 - Regenerative & Sustainability
 
 - Blockchain
-	I start to involve in the blockchain communities in 2016, including organizing blockchain meetups and events, publishing blockchain weekly events list in Shanghai, participating in blockchain hackathons. Especially we got 1st prize for Decent and 3rd prize in Wanxiang Blockchain Hackathon 2018.
+	I have been involved in the blockchain communities since 2016, including organizing blockchain meetups and events, publishing blockchain weekly events list in Shanghai, participating in blockchain hackathons. Especially we got 1st prize for Decent and 3rd prize in Wanxiang Blockchain Hackathon 2018.
 - Offline Community management
 	Besides, I have rich experiences to manage both offline and online communities. For offline communities, I organized blockchain and Javascript weekly study groups in Shanghai for 2 years. Also, I help to organize several events include Zhangjiang Blockchain Hackathon 2018, Foreign Startup Pitch Competition in Shanghai, GoHack Blockchain Hackathon 3, Startup Weekend Shanghai 2015-2016, BlocksBits Village in DefCon Beijing 2019 etc.
 - Online Community management
@@ -34,6 +38,10 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 ｜▪ [Reference](#Reference)
 
 ## Personal-Projects-in-Progress
+- [Founder | 021UP.Org | ☞ Click Here](https://021up.org/)
+	Support platform for cross-border individuals from 0 to 1; weekly curation of cross-border events, opportunities, residency programs, and funding resources.
+- [AI Automation | n8n + Generative AI | 2025 iThome Ironman](https://ithelp.ithome.com.tw/users/20178495/ironman/8470)
+	30-day series: “30 Days of Generative-AI Workflows: Practical Automation for Community Managers” — web scraping, weekly community reports, social media scheduling, and digital business-card workflows.
 - [Webmaster | TV-No.Com（無影不在）| ☞ Click Here](https://tv-no.com)
 	Website in entertainment topics, information includes TV shows, movies, celebrities.
 - [Group Admin | Marketing Oversea LINE Open Chat（行銷天下LINE社群）| ☞ Click Here](https://line.me/ti/g2/4pioBBMwj7zcSqoqydxxIg)
@@ -46,7 +54,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 - **2024, December - Present | Founder | 021UP.Org | Remote**
 	Building a support platform for cross-border individuals from 0 to 1, through decentralised participation, co-learning, and economic engagement and investment.
 - **2021, April - 2025, December | Community Lead & Collaboration Facilitator, 115B Lab (a project of Magnific Intelligence Collective, LLC) | Taipei, Taiwan**
-	Community Specialist in Regenerative & Sustainability area. As Community Lead, I was responsible for community structuring, external partnership negotiations, event planning, and hosting. In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation Lab under the Small and Medium Enterprise Administration, Ministry of Economic Affairs, Taiwan.
+	Community Specialist in Regenerative & Sustainability area. Led a 300+ member community. As Community Lead, I was responsible for community structuring, external partnership negotiations, event planning, and hosting. In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation Lab under the Small and Medium Enterprise Administration, Ministry of Economic Affairs, Taiwan.
 - **2020, November - 2025, December | Operations Specialist, Magnific Intelligence Collective, LLC. | Taipei, Taiwan**
 	Marketing Specialist to organize offline events in FinTech & US Stock Market area.
 - **2016, May - 2020, November | Cofounder/General Manager | MeetUGo/Shanghai Huang Yin Information Technology Co., Ltd. | Shanghai, Mainland China**
@@ -61,7 +69,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 	Biophysics simulation.
 
 ## Education
-- **2011 - 2013 | PhD(quitted), Physics | National Taiwan University**
+- **2011 - 2013 | PhD coursework, Physics | National Taiwan University**
 - **2007 - 2010 | MS, Physics | National Taiwan University**
 - **2003 - 2007 | BSc, Physics | National Taiwan Normal University**
 
@@ -120,7 +128,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 - 運用數據分析優化社群影響力，促進用戶參與與知識分享
 - 2024 年獲選進駐經濟部中小及新創企業署—社會創新實驗中心（第 8 屆）
 
-### **創辦人 | MeetUGo 社群平台 | 上海 | 2016 - 2020**
+### **創辦人 | MeetUGo 社群平台 | 上海 | 2016年5月 - 2020年11月**
 - 創立MeetUGo，連結在地與國際社群，推動創業與社會創新
 - 策劃數百場社群活動，涵蓋永續發展、創業、區塊鏈等主題
 - 運用數位行銷策略推廣平台，成功吸引大量用戶與合作夥伴

@@ -9,6 +9,8 @@ tags:
 
 # Portfolio 作品集
 
+**At a glance:** Community Lead & Marketing professional, 9+ years in tech and blockchain. MeetUGo: 100+ events/year, 3,000+ attendees, 200+ partner communities. 115B Lab: 300+ members, Social Innovation Lab 8th Cohort 2024. Founder, 021UP.Org (Dec 2024–present). n8n + generative AI automation, iThome Ironman 2025 (30 days). Based in Ho Chi Minh City, Vietnam — seeking international, remote-friendly Community Lead / Community & Marketing roles. Contact: huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/)
+
 ## 目錄
 
 > - [👉 目錄](#目錄)
@@ -67,7 +69,7 @@ We promote the development of a Solidarity Regenerative Economy through resource
 
 In various activities, we uphold the spirit of co-learning and deliberative participation, encouraging members to contribute resources, co-create, and share. Our community is not just a platform for exchanging information but also a space for practice.   
 
-As a Community Lead & Collaboration Facilitator, I am responsible for community structuring, external partnership negotiations, event planning, and hosting to foster cross-sector collaboration and diverse participation.
+As a Community Lead & Collaboration Facilitator, I was responsible for community structuring, external partnership negotiations, event planning, and hosting to foster cross-sector collaboration and diverse participation.
 
 In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation Lab under the Small and Medium Enterprise Administration, Ministry of Economic Affairs, Taiwan, further expanding our impact and deepening our practical actions. 
 
@@ -95,7 +97,7 @@ In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation L
 - Content-Related Work/內容相關工作
   - Role/角色：Content Creator, Editor, Community Operator / 內容創作・編輯・社群營運  
   - Articles/文字：
-    - [2024 – Present 2024-至今](https://115b.notion.site/190289418b6a800b9c9bda43e9264996?v=190289418b6a80bfa7e3000c650b4f2a)  
+    - [2024 – 2025 2024-2025年](https://115b.notion.site/190289418b6a800b9c9bda43e9264996?v=190289418b6a80bfa7e3000c650b4f2a)  
     - [2021 – 2024](https://sustainable-income-lab.github.io/)  
   - Videos/影片：
     - [YouTube](https://www.youtube.com/@115B-Lab)  
@@ -320,4 +322,15 @@ This is my thesis from the master's program in physics at National Taiwan Univer
 ### Inertia and Gravity: Thermodynamics of Spacetime / 慣性與重力:時空熱力學  
 - Year/時間：2010/2010年 
 - Role/角色：Author / 作者  
-- Link/連結: [Taiwan Thesis Knowledge Value System/臺灣博碩士論文知識加值系統](https://hdl.handle.net/11296/jntwkn)  
+- Link/連結: [Taiwan Thesis Knowledge Value System/臺灣博碩士論文知識加值系統](https://hdl.handle.net/11296/jntwkn)
+
+---
+
+## Contact / 聯絡
+
+Based in Ho Chi Minh City, Vietnam — seeking international, remote-friendly Community Lead / Community & Marketing roles in tech.
+
+- Email: huanry@021up.org
+- LinkedIn: https://www.linkedin.com/in/huanry/
+- Portfolio: https://huanry.github.io/portfolio/
+- Resume: https://huanry.github.io/resume/
