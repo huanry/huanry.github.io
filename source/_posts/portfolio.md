@@ -23,13 +23,13 @@ tags:
 > ##  <center>**Introduction 簡介**</center>
 >My past experiences are quite diverse. It all started with a five-year entrepreneurial journey in Shanghai, where I founded the cross-border community platform MeetUGo. During this period, I was involved in various roles including management, technology, marketing, and community operations. Over time, I shifted my focus from individual expertise to community management, particularly emphasizing blockchain principles, co-learning, and ecosystem development. This shift allowed me to design activities and manage teams with an ecosystem-building approach, rather than relying on a single professional skill set.
 >
->In the past five years, I have also led the establishment of the 115B Lab, which continues to focus on building a community ecosystem. Through activities and individual economic participation, we have been pushing forward this concept's development and practice.
+>From 2021 to December 2025, I also led the establishment of the 115B Lab, which focused on building a community ecosystem. Through activities and individual economic participation, we have been pushing forward this concept's development and practice.
 >
 >This portfolio not only highlights my management experiences but also includes attempts in non-work-related fields such as artistic creation, community operation, event organization, IT technology, and marketing technology. These works are still being compiled and reviewed, and I hope they can present my multidimensional experiences and creative philosophy.
 >
 > 我的過去經歷相當多元，從在上海度過五年的創業旅程開始，期間我創立了針對跨境人群的社群平台 MeetUGo，並涉獵了 管理、技術、行銷及社群營運等多方面的工作。在這段過程中，我逐漸將專注力從個人專業轉向 社群營運，特別是對 區塊鏈精神、共學 和生態系建設的深入關注。這樣的轉變使得後期的活動設計、團隊管理等創作，更多地著眼於整體生態的搭建，而非依賴單一的專業技能。
 >
-> 在近五年的工作中，我也主導建立了115B實驗室，這個實驗室延續了社群生態系建設的理念，並通過活動與個體的 經濟參與 推動這一理念的實踐與發展。
+> 在 2021 年至 2025 年 12 月的工作中，我也主導建立了115B實驗室，這個實驗室延續了社群生態系建設的理念，並通過活動與個體的 經濟參與 推動這一理念的實踐與發展。
 >
 >在這本作品集中，除了展示我的 管理經歷 外，還融入了不少 非工作領域的嘗試，如 藝術創作、社群營運、活動組織、IT 技術 和 行銷技術的實踐成果。這些作品仍在持續整理與回顧中，期待能呈現出我多維的經歷和創作理念。
 
@@ -81,7 +81,7 @@ In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation L
  
 2024 年，115B實驗室獲選進駐 經濟部中小及新創企業署—社會創新實驗中心（第 8 屆），進一步擴大影響力，深化我們的實踐行動。
 
-- Time/時間：2021 – Present / 2021年-至今  
+- Time/時間：2021 – 2025, December / 2021年-2025年12月  
 - Role/角色：Community Lead & Collaboration Facilitator / 社群協作激勵師・社群主理人  
 - Honor/榮譽：Selected for the 8th Cohort of the Social Innovation Lab (MOEA) in 2024 / 2024年獲選入駐經濟部中小及新創企業署-社會創新實驗中心-第8屆  
 - Video/影片：[YouTube](https://www.youtube.com/watch?v=F613YyRHcfA)  
@@ -130,7 +130,7 @@ MeetUGo 創立於 2016 年，最初於深圳參加創業比賽，隨後轉至上
 
 2020 年疫情後，MeetUGo 停止營運，我隨後加入 嘉鼎智能 團隊，並推動 115B 實驗室 成立，延續對 社群共學與經濟參與 的探索。
 
-- Time/時間：2016 – 2020  
+- Time/時間：2016, May – 2020, November / 2016年5月-2020年11月  
 - Role/角色：Founder & CEO / 創始人・總經理  
 - Website & App/網站及APP：[Wayback Machine 網路時光機](https://web.archive.org/web/20191209180642/http://meetugo.com/)  
 - Sub-projects/子項目：

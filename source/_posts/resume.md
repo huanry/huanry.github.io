@@ -6,7 +6,9 @@ tags:
 ---
 
 ## About-Me
-I'm Huanry from Taiwan, worked with fintech & social media startups in the past 6 years. My main role is to manage the team for marketing, community build-up, business development, and product build-up.
+I'm Huanry from Taiwan, worked with fintech & social media startups in the past 9+ years. My main role is to manage the team for marketing, community build-up, business development, and product build-up.
+
+Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly Community Lead / Community & Marketing roles in tech.
 
 <!--more-->
 
@@ -16,9 +18,9 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 
 - Blockchain
 	I start to involve in the blockchain communities in 2016, including organizing blockchain meetups and events, publishing blockchain weekly events list in Shanghai, participating in blockchain hackathons. Especially we got 1st prize for Decent and 3rd prize in Wanxiang Blockchain Hackathon 2018.
-- Offline Community managment
+- Offline Community management
 	Besides, I have rich experiences to manage both offline and online communities. For offline communities, I organized blockchain and Javascript weekly study groups in Shanghai for 2 years. Also, I help to organize several events include Zhangjiang Blockchain Hackathon 2018, Foreign Startup Pitch Competition in Shanghai, GoHack Blockchain Hackathon 3, Startup Weekend Shanghai 2015-2016, BlocksBits Village in DefCon Beijing 2019 etc.
-- Online Community managment
+- Online Community management
 	For online communities, I have experiences to help our team and other teams to manage and optimize WordPress site, and SEO building. WeChat, Telegram, Facebook ...
 
 ## Table
@@ -41,13 +43,15 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 ### Company-Experience
 
 
-- **2021, April - Present | Community Collaboration Motivator/Economic Collaboration Designer/Principal, 115B Lab | Taipei, Taiwan**
-	Community Specialist in Regenerative & Sustainability area.
-- **2020, November - Present | Operations Specialist, Magnific Intelligence Collective, LLC. | Taipei, Taiwan**
+- **2024, December - Present | Founder | 021UP.Org | Remote**
+	Building a support platform for cross-border individuals from 0 to 1, through decentralised participation, co-learning, and economic engagement and investment.
+- **2021, April - 2025, December | Community Lead & Collaboration Facilitator, 115B Lab (a project of Magnific Intelligence Collective, LLC) | Taipei, Taiwan**
+	Community Specialist in Regenerative & Sustainability area. As Community Lead, I was responsible for community structuring, external partnership negotiations, event planning, and hosting. In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation Lab under the Small and Medium Enterprise Administration, Ministry of Economic Affairs, Taiwan.
+- **2020, November - 2025, December | Operations Specialist, Magnific Intelligence Collective, LLC. | Taipei, Taiwan**
 	Marketing Specialist to organize offline events in FinTech & US Stock Market area.
-- **2016 - 2020 | Cofounder/General Manager | MeetUGo/Shanghai Huang Yin Information Technology Co., Ltd. | Shanghai, Maniland China**
+- **2016, May - 2020, November | Cofounder/General Manager | MeetUGo/Shanghai Huang Yin Information Technology Co., Ltd. | Shanghai, Mainland China**
 	I found MeetUGo platform as a social calendar in 2016 and set up the company in 2018.
-	My play different role including manage the team for community build-up, business development, and product build-up, social media management, SEO management.
+	I played different roles including managing the team for community build-up, business development, and product build-up, social media management, SEO management.
 	We organize 100+ events/year with 3000+ attendees, connect with 200+ communities in Shanghai. Our weekly newsletters have average 300+ unique views every week.
 - **2014 - 2015 | MA | Ying Hua International | Zhongshan, Guangdong, Mainland China**
 	Ying Hua is a shoe last company. I play different roles in the company include sales management, factory production line management ...
@@ -59,39 +63,40 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 ## Education
 - **2011 - 2013 | PhD(quitted), Physics | National Taiwan University**
 - **2007 - 2010 | MS, Physics | National Taiwan University**
-- **2003 - 2007 | BC, Physics | National Taiwan Normal University**
+- **2003 - 2007 | BSc, Physics | National Taiwan Normal University**
 
 ## Skills
-- Managment
-	Startup team recruiting, team managment.
+- Management
+	Startup team recruiting, team management.
 - Digital Marketing
 	- SEO strategy
 		Keywords planning, SEO content writing, website performance optimization planning, search console.
 	- Community Management
-		WeChat/Telegram/Facebook/Medium/Reddit social medias/groups managment.
+		WeChat/Telegram/Facebook/Medium/Reddit social medias/groups management.
 	- Marketing analytics
 		Google Analytics, Microsoft Clarity, Google Search Console, Google Tag Manager.
 	- [Website management（☞ Click Here）](https://ws.learnthings.online/)
 		WordPress website, HEXO static website.
 	- Content building
 		Text contents for SEO, podcast building, video building.
-	- Marketing champaign
+	- Marketing campaign
 		Facebook Ads campaign.
 - Offline Marketing
 	Event organizing, event promotion, event hosting.
-- Product Managment
-	Business model canvas, pitch deck buiding, MVP building.
+- Product Management
+	Business model canvas, pitch deck building, MVP building.
 - Coding[（☞ Click Here for Github）](https://github.com/SweetVinegar)
 	Basic HTML, Keystone.js（Node.js CMS framework）.
 
 ## Reference
 - [Linkedin](https://www.linkedin.com/in/huanry/)
+- [Portfolio](https://huanry.github.io/portfolio/)
 - [Websites](https://ws.learnthings.online/)
 - [Github](https://github.com/SweetVinegar)
 
 ---
 ## **簡介**
-熱愛探索世界與社群連結的創新者，擁有豐富的數位創業、遠端團隊管理與社群運營經驗。自物理學術背景轉向社會創新與社群經營，曾創立MeetUGo社群平台，推動數位社群與跨文化交流。擅長數位工具運用、遠端協作與社群增長，並熱衷於審議式民主與社會創新。希望透過數位遊牧的方式，將技術與社會影響力結合，實現全球協作與創新。
+熱愛探索世界與社群連結的創新者，擁有豐富的數位創業、遠端團隊管理與社群運營經驗。目前定居越南胡志明市，尋找國際、遠端友善的社群主理人／社群行銷職位。自物理學術背景轉向社會創新與社群經營，曾創立MeetUGo社群平台，推動數位社群與跨文化交流。擅長數位工具運用、遠端協作與社群增長，並熱衷於審議式民主與社會創新。希望透過數位遊牧的方式，將技術與社會影響力結合，實現全球協作與創新。
 
 ---
 
@@ -105,10 +110,15 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 ---
 
 ## **工作經驗**
-### **營運專員 | 嘉鼎智能 / 永續所得-115B實驗室 | 台灣 | 2020 - 至今**
+### **創辦人 | 021UP.Org | 遠端 | 2024年12月 - 至今**
+- 為跨境人群打造從 0 到 1 的輔助平台，透過分散式共同參與、共學，以及經濟參與與投資，協助個人建立跨境生活與事業
+- 每週整理跨境活動、創業機會、駐村計畫與補助資源，分享至各大社群
+
+### **社群主理人／社群協作激勵師 | 嘉鼎智能 — 115B實驗室（永續所得實驗室） | 台灣 | 2020年11月 - 2025年12月**
 - 建立「永續所得-115B實驗室」，推動個人財務與永續發展教育，社群成員超過300人
 - 管理社群媒體（Facebook, LINE），舉辦線上/線下討論與工作坊，提升參與度
 - 運用數據分析優化社群影響力，促進用戶參與與知識分享
+- 2024 年獲選進駐經濟部中小及新創企業署—社會創新實驗中心（第 8 屆）
 
 ### **創辦人 | MeetUGo 社群平台 | 上海 | 2016 - 2020**
 - 創立MeetUGo，連結在地與國際社群，推動創業與社會創新
