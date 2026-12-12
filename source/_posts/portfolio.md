@@ -2,6 +2,8 @@
 title: Portfolio 作品集
 date: 2025-03-02 18:00:00
 cover: /img/huanry.png
+coverWidth: 810
+coverHeight: 171
 tags:
 ---
 

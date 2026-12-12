@@ -2,6 +2,8 @@
 title: resume
 date: 2021-05-29 20:31:28
 cover: /img/huanry.png
+coverWidth: 810
+coverHeight: 171
 tags:
 ---
 
