@@ -11,7 +11,7 @@ tags:
 
 # Portfolio 作品集
 
-**At a glance:** Community Lead & Marketing professional, 9+ years in tech and blockchain. MeetUGo: 100+ events/year, 3,000+ attendees, 200+ partner communities. 115B Lab: 300+ members, Social Innovation Lab 8th Cohort 2024. Founder, 021UP.Org (Dec 2024–present). n8n + generative AI automation, iThome Ironman 2025 (30 days). Based in Ho Chi Minh City, Vietnam — seeking international, remote-friendly Community Lead / Community & Marketing roles. Contact: huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/)
+**At a glance:** Community Lead & Marketing professional, 9+ years in tech and blockchain. MeetUGo: 100+ events/year, 3,000+ attendees, 200+ partner communities. 115B Lab: 300+ members, Social Innovation Lab 8th Cohort 2024. Founder, 021UP.Org (Dec 2024–present). Board Member (理事), CEEPA 中華經濟環境策進會 (2025–present). n8n + generative AI automation, iThome Ironman 2025 (30 days). Based in Ho Chi Minh City, Vietnam — seeking international, remote-friendly Community Lead / Community & Marketing roles. Contact: huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/)
 
 ## 目錄
 
@@ -39,6 +39,17 @@ tags:
 
 ---
 > ##  <center>**Management 管理**</center>
+
+### CEEPA 中華經濟環境策進會
+
+Board Member (理事) of the Chinese Economic Environment Provisioning Association (CEEPA), serving on its 3rd board since 2025. CEEPA integrates economic and social values and breaks down barriers between nonprofit and for-profit organizations, with core ideas of regenerative circularity, social resilience, and the solidarity economy.
+
+擔任社團法人中華經濟環境策進會（CEEPA）第 3 屆理事（2025 年至今）。協會致力於推動經濟與社會價值的結合，打破非營利組織與營利組織之間的藩籬，核心理念為再生循環、社會韌性、團結經濟。
+
+- Time/時間：2025 – Present / 2025年-至今
+- Role/角色：Board Member / 理事（第 3 屆）
+- Website/網站：[CEEPA](https://ceepa.115b.org/關於我們)
+- Public record/公開登記：[Taipei District Court announcement 臺灣臺北地方法院法人登記公告](https://www.judicial.gov.tw/tw/cp-144-1594653-a58b6-1.html)
 
 ### 021UP.Org
 

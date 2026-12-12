@@ -12,7 +12,7 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 
 Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly Community Lead / Community & Marketing roles in tech.
 
-**At a glance:** 100+ events/year · 3,000+ attendees · 200+ partner communities (MeetUGo) · 300+ members, Social Innovation Lab 8th Cohort 2024 (115B Lab) · Founder, 021UP.Org · n8n + generative AI automation, iThome Ironman 2025 (30 days)
+**At a glance:** 100+ events/year · 3,000+ attendees · 200+ partner communities (MeetUGo) · 300+ members, Social Innovation Lab 8th Cohort 2024 (115B Lab) · Founder, 021UP.Org · Board Member, CEEPA 中華經濟環境策進會理事 · n8n + generative AI automation, iThome Ironman 2025 (30 days)
 
 **Contact:** Ho Chi Minh City, Vietnam · huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/) · [Portfolio](https://huanry.github.io/portfolio/)
 
@@ -55,6 +55,8 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 
 - **2024, December - Present | Founder | 021UP.Org | Remote**
 	Building a support platform for cross-border individuals from 0 to 1, through decentralised participation, co-learning, and economic engagement and investment.
+- **2025 - Present | Board Member (理事), Chinese Economic Environment Provisioning Association (CEEPA) 中華經濟環境策進會 | Taipei, Taiwan**
+	Serving on the 3rd board of CEEPA, which integrates economic and social values and breaks down barriers between nonprofit and for-profit organizations, with core ideas of regenerative circularity, social resilience, and the solidarity economy. [CEEPA](https://ceepa.115b.org/關於我們) · [Taipei District Court registration announcement](https://www.judicial.gov.tw/tw/cp-144-1594653-a58b6-1.html)
 - **2021, April - 2025, December | Community Lead & Collaboration Facilitator, 115B Lab (a project of Magnific Intelligence Collective, LLC) | Taipei, Taiwan**
 	Community Specialist in Regenerative & Sustainability area. Led a 300+ member community. As Community Lead, I was responsible for community structuring, external partnership negotiations, event planning, and hosting. In 2024, 115B Lab was selected to join the 8th Cohort of the Social Innovation Lab under the Small and Medium Enterprise Administration, Ministry of Economic Affairs, Taiwan.
 - **2020, November - 2025, December | Operations Specialist, Magnific Intelligence Collective, LLC. | Taipei, Taiwan**
@@ -123,6 +125,10 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 ### **創辦人 | 021UP.Org | 遠端 | 2024年12月 - 至今**
 - 為跨境人群打造從 0 到 1 的輔助平台，透過分散式共同參與、共學，以及經濟參與與投資，協助個人建立跨境生活與事業
 - 每週整理跨境活動、創業機會、駐村計畫與補助資源，分享至各大社群
+
+### **理事 | 社團法人中華經濟環境策進會（CEEPA） | 台北 | 2025年 - 至今**
+- 擔任第 3 屆理事；協會致力於推動經濟與社會價值的結合，打破非營利組織與營利組織之間的藩籬，核心理念為再生循環、社會韌性、團結經濟
+- 公開資料：[CEEPA 官網](https://ceepa.115b.org/關於我們) · [臺灣臺北地方法院法人登記公告](https://www.judicial.gov.tw/tw/cp-144-1594653-a58b6-1.html)
 
 ### **社群主理人／社群協作激勵師 | 嘉鼎智能 — 115B實驗室（永續所得實驗室） | 台灣 | 2020年11月 - 2025年12月**
 - 建立「永續所得-115B實驗室」，推動個人財務與永續發展教育，社群成員超過300人
