@@ -286,7 +286,7 @@ This is a lifestyle and travel media platform I managed while in Shanghai.
 ---
 > ##  <center>Technology 技術</center>
 
-### AI & Community Automation AI 與社群自動化  
+### AI and Community Automation AI 與社群自動化  
 
 ![](https://ithelp.ithome.com.tw/upload/images/20250913/20178495DAgA91v52l.png)
 
