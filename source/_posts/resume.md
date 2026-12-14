@@ -12,7 +12,7 @@ I'm Huanry from Taiwan, worked with fintech & social media startups in the past 
 
 Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly Community Lead / Community & Marketing roles in tech.
 
-**At a glance:** 100+ events/year · 3,000+ attendees · 200+ partner communities (MeetUGo) · 300+ members, Social Innovation Lab 8th Cohort 2024 (115B Lab) · Founder, 021UP.Org · Board Member, CEEPA 中華經濟環境策進會理事 · n8n + generative AI automation, iThome Ironman 2025 (30 days)
+**At a glance:** over 100 events in total · 3,000+ attendees · 200+ partner communities (MeetUGo) · 300+ members, Social Innovation Lab 8th Cohort 2024 (115B Lab) · Founder, 021UP.Org · Board Member, CEEPA 中華經濟環境策進會理事 · AI automation with agents (Muse, Claude Code, Hermes), orchestrated via n8n; iThome Ironman 2025 (30 days)
 
 **Contact:** Ho Chi Minh City, Vietnam · huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/) · [Portfolio](https://huanry.github.io/portfolio/)
 
@@ -42,7 +42,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 ## Personal-Projects-in-Progress
 - [Founder | 021UP.Org | ☞ Click Here](https://021up.org/)
 	Support platform for cross-border individuals from 0 to 1; weekly curation of cross-border events, opportunities, residency programs, and funding resources.
-- [AI Automation | n8n + Generative AI | 2025 iThome Ironman](https://ithelp.ithome.com.tw/users/20178495/ironman/8470)
+- [AI Automation with Agents (Muse, Claude Code, Hermes), Orchestrated via n8n | 2025 iThome Ironman](https://ithelp.ithome.com.tw/users/20178495/ironman/8470)
 	30-day series: “30 Days of Generative-AI Workflows: Practical Automation for Community Managers” — web scraping, weekly community reports, social media scheduling, and digital business-card workflows.
 - [Webmaster | TV-No.Com（無影不在）| ☞ Click Here](https://tv-no.com)
 	Website in entertainment topics, information includes TV shows, movies, celebrities.
@@ -64,7 +64,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 - **2016, May - 2020, November | Cofounder/General Manager | MeetUGo/Shanghai Huang Yin Information Technology Co., Ltd. | Shanghai, Mainland China**
 	I found MeetUGo platform as a social calendar in 2016 and set up the company in 2018.
 	I played different roles including managing the team for community build-up, business development, and product build-up, social media management, SEO management.
-	We organize 100+ events/year with 3000+ attendees, connect with 200+ communities in Shanghai. Our weekly newsletters have average 300+ unique views every week.
+	We organized over 100 events in total, with 3,000+ attendees, connecting 200+ communities in Shanghai. Our weekly newsletters have average 300+ unique views every week.
 - **2014 - 2015 | MA | Ying Hua International | Zhongshan, Guangdong, Mainland China**
 	Ying Hua is a shoe last company. I play different roles in the company include sales management, factory production line management ...
 - **2013 | Sales Engineer | Rainbow Light Co. Ltd. | Taoyuan, Taiwan**
@@ -116,6 +116,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 - **數位技能**：網站建置（WordPress, Webflow）、社交媒體經營、數據分析（Google Analytics）
 - **遠端協作**：Notion, Slack, Trello, Zoom  
 - **社群營運與增長**：社群管理、內容行銷、活動策劃
+- **AI 自動化**：使用 AI 代理（Muse、Claude Code、Hermes），以 n8n 等工具串接編排，應用於社群營運自動化
 - **國際與跨文化經驗**：在台灣、中國等地創業與社群經營，連結不同文化背景的夥伴
 - **專案管理與創業**：從0到1建立產品與社群，推動創新計畫
 
@@ -138,7 +139,7 @@ Based in Ho Chi Minh City, Vietnam, I am seeking international, remote-friendly 
 
 ### **創辦人 | MeetUGo 社群平台 | 上海 | 2016年5月 - 2020年11月**
 - 創立MeetUGo，連結在地與國際社群，推動創業與社會創新
-- 策劃數百場社群活動，涵蓋永續發展、創業、區塊鏈等主題
+- 策劃逾百場社群活動，累計參與者超過 3,000 人、連結 200+ 社群，涵蓋永續發展、創業、區塊鏈等主題
 - 運用數位行銷策略推廣平台，成功吸引大量用戶與合作夥伴
 
 ### **儲備幹部 | 英華鞋楦國際 | 廣東 | 2014 - 2015**

@@ -11,7 +11,7 @@ tags:
 
 # Portfolio 作品集
 
-**At a glance:** Community Lead & Marketing professional, 9+ years in tech and blockchain. MeetUGo: 100+ events/year, 3,000+ attendees, 200+ partner communities. 115B Lab: 300+ members, Social Innovation Lab 8th Cohort 2024. Founder, 021UP.Org (Dec 2024–present). Board Member (理事), CEEPA 中華經濟環境策進會 (2025–present). n8n + generative AI automation, iThome Ironman 2025 (30 days). Based in Ho Chi Minh City, Vietnam — seeking international, remote-friendly Community Lead / Community & Marketing roles. Contact: huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/)
+**At a glance:** Community Lead & Marketing professional, 9+ years in tech and blockchain. MeetUGo: over 100 events in total, 3,000+ attendees, 200+ partner communities. 115B Lab: 300+ members, Social Innovation Lab 8th Cohort 2024. Founder, 021UP.Org (Dec 2024–present). Board Member (理事), CEEPA 中華經濟環境策進會 (2025–present). AI automation with agents (Muse, Claude Code, Hermes), orchestrated via n8n; iThome Ironman 2025 (30 days). Based in Ho Chi Minh City, Vietnam — seeking international, remote-friendly Community Lead / Community & Marketing roles. Contact: huanry@021up.org · [LinkedIn](https://www.linkedin.com/in/huanry/)
 
 ## 目錄
 
@@ -286,15 +286,15 @@ This is a lifestyle and travel media platform I managed while in Shanghai.
 ---
 > ##  <center>Technology 技術</center>
 
-### Community Automation 社群自動化（n8n）  
+### AI & Community Automation AI 與社群自動化  
 
 ![](https://ithelp.ithome.com.tw/upload/images/20250913/20178495DAgA91v52l.png)
 
-Since mid-2025, I’ve been working with n8n to streamline community operations. My automations cover web data scraping, weekly community report generation, social media content scheduling and publishing, and digital business-card management workflows.
+Since mid-2025, I’ve been using AI agents (Muse, Claude Code, Hermes), orchestrated with tools like n8n, to streamline community operations. My automations cover web data scraping, weekly community report generation, social media content scheduling and publishing, and digital business-card management workflows.
 
 In 2025, I also joined the **iThome Ironman Challenge**, completing a 30-day series titled *“30 Days of Generative-AI Workflows: Practical Automation for Community Managers”* to document real n8n use cases in community management.
 
-我自 2025 年年中開始學習與使用 n8n，主要應用在社群管理工作。常見的自動化場景包含：網站資料爬取、社群週報生成、貼文排程與發佈、個人名片管理工具等。
+我自 2025 年年中開始使用 AI 代理（如 Muse、Claude Code、Hermes），並以 n8n 等工具串接編排，主要應用在社群管理工作。常見的自動化場景包含：網站資料爬取、社群週報生成、貼文排程與發佈、個人名片管理工具等。
 
 同年，我以「30 天生成式 AI 工作流：社群經營者的自動化實戰」參加 **2025 iThome 鐵人賽**，以 30 天連續分享的方式紀錄 n8n 在社群經營中的實際應用，成功完賽。
 
