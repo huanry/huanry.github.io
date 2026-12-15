@@ -157,6 +157,30 @@
   .btn-linkedin:active{transform:translateY(0)}
   .btn-linkedin:focus-visible{outline:3px solid rgba(125,211,252,.7);outline-offset:3px}
 
+  .btn-exchange{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    min-height:58px;
+    padding:0 24px;
+    border-radius:999px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.22);
+    color:#fff;
+    font-size:1.02rem;
+    font-weight:700;
+    letter-spacing:.005em;
+    text-decoration:none;
+    transition:transform .18s ease, background .18s ease, border-color .18s ease;
+  }
+  .btn-exchange:hover{transform:translateY(-1px);background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.38)}
+  .btn-exchange:active{transform:translateY(0)}
+  .btn-exchange:focus-visible{outline:3px solid rgba(125,211,252,.7);outline-offset:3px}
+  @media (max-width:719px){
+    .btn-exchange{display:none}
+  }
+
   .link-plain{
     display:inline-flex;
     align-items:center;
@@ -607,6 +631,10 @@
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm6 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 21 11.1 21 14.05V21h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.37 1.6-2.37 3.27V21H9V9z"/></svg>
               Connect on LinkedIn
             </a>
+            <a class="btn-exchange" href="https://n8n.021up.org/form/namecard" data-namecard-open aria-haspopup="dialog" aria-controls="namecardModal">
+              <span aria-hidden="true">🤝</span>
+              Exchange contact
+            </a>
             <a class="link-plain" href="https://huanry.github.io/portfolio/" target="_blank" rel="noopener">Portfolio&nbsp;↗</a>
           </div>
 
@@ -807,6 +835,16 @@
           </a>
         </li>
         <li>
+          <a class="contact-row" href="https://n8n.021up.org/form/namecard" data-namecard-open aria-haspopup="dialog" aria-controls="namecardModal">
+            <span class="c-icon" aria-hidden="true">🤝</span>
+            <span class="c-body">
+              <span class="c-label">Exchange contact</span>
+              <span class="c-value">Share your card — I'll send you a greeting</span>
+            </span>
+            <span class="c-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
           <a class="contact-row" href="https://huanry.github.io/portfolio/" target="_blank" rel="noopener">
             <span class="c-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>
@@ -887,6 +925,9 @@
   }
   frame.addEventListener('load',function(){loading.classList.add('done');});
   cta.addEventListener('click',function(e){e.preventDefault();open();});
+  document.querySelectorAll('[data-namecard-open]').forEach(function(el){
+    el.addEventListener('click',function(e){e.preventDefault();open();});
+  });
   closeBtn.addEventListener('click',close);
   modal.addEventListener('click',function(e){if(e.target===modal)close();});
   document.addEventListener('keydown',function(e){
