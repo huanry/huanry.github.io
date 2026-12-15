@@ -456,6 +456,97 @@
   /* ---------- Sticky mobile CTA ---------- */
   .mobile-cta{display:none}
 
+
+  /* ---------- Floating name-card button + modal ---------- */
+  .namecard-fab{
+    position:fixed;
+    right:18px;
+    bottom:calc(24px + env(safe-area-inset-bottom));
+    z-index:60;
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    min-height:54px;
+    padding:0 22px;
+    border:0;
+    border-radius:999px;
+    background:linear-gradient(135deg,#2E8BFF,#7C5CFC);
+    color:#fff;
+    font:inherit;
+    font-size:.98rem;
+    font-weight:700;
+    letter-spacing:.01em;
+    cursor:pointer;
+    box-shadow:0 14px 34px rgba(46,139,255,.42),0 4px 14px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.28);
+    transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+    animation:namecard-in .6s cubic-bezier(.22,.68,.32,1) .9s backwards;
+  }
+  .namecard-fab .nc-ico{font-size:1.15rem;line-height:1}
+  .namecard-fab:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 18px 40px rgba(46,139,255,.5),0 6px 18px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.28)}
+  .namecard-fab:active{transform:translateY(0)}
+  .namecard-fab:focus-visible{outline:3px solid rgba(125,211,252,.8);outline-offset:3px}
+  @keyframes namecard-in{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+  @media (max-width:719px){
+    .namecard-fab{right:14px;bottom:calc(84px + env(safe-area-inset-bottom));min-height:52px;padding:0 19px;font-size:.94rem}
+  }
+
+  .namecard-modal{
+    position:fixed;inset:0;z-index:100;
+    display:none;
+    align-items:center;justify-content:center;
+    padding:18px;
+    background:rgba(3,5,9,.72);
+    -webkit-backdrop-filter:blur(8px);
+    backdrop-filter:blur(8px);
+  }
+  .namecard-modal.open{display:flex}
+  .namecard-dialog{
+    position:relative;
+    width:min(560px,100%);
+    height:min(84dvh,760px);
+    display:flex;flex-direction:column;
+    border-radius:22px;
+    background:#0B0F17;
+    border:1px solid rgba(255,255,255,.12);
+    box-shadow:0 30px 80px rgba(0,0,0,.65);
+    overflow:hidden;
+    animation:namecard-pop .28s cubic-bezier(.22,.68,.32,1);
+  }
+  @keyframes namecard-pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+  .namecard-head{
+    display:flex;align-items:center;gap:12px;
+    padding:15px 18px;
+    border-bottom:1px solid rgba(255,255,255,.09);
+  }
+  .namecard-head .nc-title{font-weight:750;font-size:1rem;letter-spacing:-.01em}
+  .namecard-head .nc-sub{font-size:.8rem;color:var(--muted);margin-top:1px}
+  .namecard-head .nc-spacer{flex:1}
+  .namecard-open{
+    font-size:.8rem;font-weight:600;color:#BBD0E8;text-decoration:none;white-space:nowrap;
+    border-bottom:1px solid rgba(187,208,232,.3);padding-bottom:1px;
+  }
+  .namecard-open:hover{color:#fff}
+  .namecard-close{
+    flex:none;width:38px;height:38px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.14);
+    background:rgba(255,255,255,.06);color:#fff;
+    font-size:1.05rem;line-height:1;cursor:pointer;
+  }
+  .namecard-close:hover{background:rgba(255,255,255,.13)}
+  .namecard-close:focus-visible,.namecard-open:focus-visible{outline:3px solid rgba(125,211,252,.8);outline-offset:2px}
+  .namecard-frame{flex:1;width:100%;border:0;background:#fff}
+  .namecard-loading{
+    position:absolute;inset:69px 0 0;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--muted);font-size:.9rem;background:#0B0F17;
+    transition:opacity .3s ease;pointer-events:none;
+  }
+  .namecard-loading.done{opacity:0}
+  @media (max-width:719px){
+    .namecard-modal{padding:10px}
+    .namecard-dialog{height:min(88dvh,760px);border-radius:18px}
+  }
+
   /* ---------- Motion ---------- */
   @keyframes rise{
     from{opacity:0;transform:translateY(12px)}
@@ -784,6 +875,61 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm6 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 21 11.1 21 14.05V21h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.37 1.6-2.37 3.27V21H9V9z"/></svg>
   Connect on LinkedIn
 </a>
+
+
+<button class="namecard-fab" id="namecardFab" type="button" aria-haspopup="dialog" aria-controls="namecardModal" aria-label="交換名片 Exchange business cards">
+  <span class="nc-ico" aria-hidden="true">🤝</span>
+  <span>交換名片 · Exchange contact</span>
+</button>
+
+<div class="namecard-modal" id="namecardModal" role="dialog" aria-modal="true" aria-labelledby="namecardTitle" hidden>
+  <div class="namecard-dialog">
+    <div class="namecard-head">
+      <div>
+        <div class="nc-title" id="namecardTitle">🤝 交換名片 · Exchange business cards</div>
+        <div class="nc-sub">上傳你的名片，或留下姓名與 email，我會寄問候信給你。</div>
+      </div>
+      <div class="nc-spacer"></div>
+      <a class="namecard-open" href="https://n8n.021up.org/form/namecard" target="_blank" rel="noopener">在新分頁開啟 ↗</a>
+      <button class="namecard-close" id="namecardClose" type="button" aria-label="關閉 Close">✕</button>
+    </div>
+    <div class="namecard-loading" id="namecardLoading">表單載入中… Loading form…</div>
+    <iframe class="namecard-frame" id="namecardFrame" title="Exchange business cards form" loading="lazy" allow="clipboard-write"></iframe>
+  </div>
+</div>
+
+<script>
+(function(){
+  var fab=document.getElementById('namecardFab');
+  var modal=document.getElementById('namecardModal');
+  var closeBtn=document.getElementById('namecardClose');
+  var frame=document.getElementById('namecardFrame');
+  var loading=document.getElementById('namecardLoading');
+  var FORM_URL='https://n8n.021up.org/form/namecard';
+  var loaded=false,lastFocus=null;
+  function open(){
+    lastFocus=document.activeElement;
+    modal.hidden=false;
+    requestAnimationFrame(function(){modal.classList.add('open');});
+    document.body.style.overflow='hidden';
+    if(!loaded){loaded=true;frame.src=FORM_URL;}
+    closeBtn.focus();
+  }
+  function close(){
+    modal.classList.remove('open');
+    modal.hidden=true;
+    document.body.style.overflow='';
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  frame.addEventListener('load',function(){loading.classList.add('done');});
+  fab.addEventListener('click',open);
+  closeBtn.addEventListener('click',close);
+  modal.addEventListener('click',function(e){if(e.target===modal)close();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('open'))close();
+  });
+})();
+</script>
 
 </body>
 </html>
