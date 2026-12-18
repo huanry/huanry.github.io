@@ -31,7 +31,7 @@ tags:
 - **去年：n8n。** 省下約 70% 的時間，但我還是監工。
 - **今年：AI Agent，像是 Muse。** 省下約 99%（這是我的估計），我只剩最後一下。
 
-去年我把第二階段寫成了 iThome 鐵人賽系列文〈[30 天生成式 AI 工作流：社群經營者的自動化實戰](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470)〉，其中 [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) 講的就是這條週報生產線，開頭引言是：「重複的事交給機器，留下的精力才是你的價值所在。」
+去年我把第二階段寫成了 [iThome 鐵人賽系列文](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470)〈[30 天生成式 AI 工作流：社群經營者的自動化實戰](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470)〉，其中 [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) 講的就是這條週報生產線，開頭引言是：「重複的事交給機器，留下的精力才是你的價值所在。」
 
 這篇是續集，講第三階段：剩下的人工，是怎麼被吃掉的；為什麼之前不做；以及為什麼我還留著 1% 不交。
 
@@ -58,7 +58,7 @@ tags:
 
 **第一，n8n 有時候會出錯，而且錯得很安靜。** 自動化最怕的不是報錯，是「假成功」：執行紀錄顯示 success，其實什麼都沒做。我真的遇過——某個流程用聊天指令觸發，0.14 秒就回報成功，資料一筆都沒進。正常要跑幾十分鐘到幾小時的流程，秒級完成就是有問題。但 n8n 不會懷疑自己，它只會把綠色勾勾秀給你看。所以流程中間要有人盯：這一步真的跑了嗎？筆數對嗎？盯的人，就是我。
 
-**第二，逐條給 AI 判斷，會吃 API 額度。** 活動清單一週動輒一兩百筆。「這場適不適合外語參加者？」逐條呼叫 AI，額度燒得快；批次塞進去，又容易格式跑掉、對不齊。去年我在 Day 28 寫過：1 筆資料跑 30 秒，1000 筆就是 500 分鐘，API 額度也爆掉。為了省錢和穩定，我寧可自己掃標題、自己勾選。眼睛掃一兩百個標題不難，難的是它每週都來一次，而且卡在流程正中間——我不勾，後面全部停擺。
+**第二，逐條給 AI 判斷，會吃 API 額度。** 活動清單一週動輒一兩百筆。「這場適不適合外語參加者？」逐條呼叫 AI，額度燒得快；批次塞進去，又容易格式跑掉、對不齊。去年我在 [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) 寫過：1 筆資料跑 30 秒，1000 筆就是 500 分鐘，API 額度也爆掉。為了省錢和穩定，我寧可自己掃標題、自己勾選。眼睛掃一兩百個標題不難，難的是它每週都來一次，而且卡在流程正中間——我不勾，後面全部停擺。
 
 所以去年的狀態是：機器做 70% 的粗活，我做 30% 的監工、判斷、收尾。時間省很多，但人被綁在生產線中間。
 
@@ -105,7 +105,7 @@ tags:
 
 解法不是把文件寫得更長，而是分工：確定性的部分交給 n8n 的節點（它不會恍神，寫死就是寫死），不確定性的部分才交給 Agent 的判斷。讓每個工具做它最擅長的事，整體才穩。
 
-不過話也說在前面：如果模型成本越來越低、支援的字元（token）越來越大，這個分工的天平會慢慢傾斜。到那時候，**n8n 這樣的分工，可能就會逐漸消失**——不是因為它不好，而是「先寫死流程再執行」這個前提，會被「直接交代目標、Agent 自己規劃執行」取代。去年我在鐵人賽寫過「理論上可以全丟給 AI Agent，但實際上還不行」。一年過去，我的答案變成：大部分可以了，剩下的看成本。
+不過話也說在前面：如果模型成本越來越低、支援的字元（token）越來越大，這個分工的天平會慢慢傾斜。到那時候，**n8n 這樣的分工，可能就會逐漸消失**——不是因為它不好，而是「先寫死流程再執行」這個前提，會被「直接交代目標、Agent 自己規劃執行」取代。去年我在[鐵人賽系列文](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470)寫過「理論上可以全丟給 AI Agent，但實際上還不行」。一年過去，我的答案變成：大部分可以了，剩下的看成本。
 
 分工是成本的解法，不是能力的邊界。當成本不再是問題，分工就會退場。
 
@@ -126,7 +126,7 @@ tags:
 
 ## 結尾
 
-去年 Day 28 的後記我寫：n8n 的價值在於它不是非黑即白的 0 或 1，不一定要完全自動化才有用，半自動化也能帶來巨大的時間節省。
+去年 [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) 的後記我寫：n8n 的價值在於它不是非黑即白的 0 或 1，不一定要完全自動化才有用，半自動化也能帶來巨大的時間節省。
 
 今年補一句：**Agent 的價值也不在取代 n8n，而在補上它最弱的那一段——出錯時沒人知道、判斷時沒人敢放手。**
 
@@ -162,7 +162,7 @@ Automating that job happened in three stages:
 - **Last year: n8n.** About 70% of the time saved, but I was still the supervisor.
 - **This year: an AI agent, Muse.** About 99% saved (my estimate); only the last tap is mine.
 
-Last year I wrote stage two up as an iThome Ironman series, "[30 Days of Generative AI Workflows: Automation in Practice for a Community Manager](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470)" (in Chinese). [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) covers this digest production line, opening with the line: "Give repetitive work to machines; the energy you keep is where your value is."
+Last year I wrote stage two up as an [iThome Ironman series](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470), "[30 Days of Generative AI Workflows: Automation in Practice for a Community Manager](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470)" (in Chinese). [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) covers this digest production line, opening with the line: "Give repetitive work to machines; the energy you keep is where your value is."
 
 This is the sequel: how the remaining manual work got eaten, why I didn't do it earlier, and why I still keep 1% for myself.
 
@@ -189,7 +189,7 @@ Why keep them? Not laziness — I did the math. Two reasons.
 
 **First, n8n sometimes fails, and fails quietly.** The scariest automation failure isn't an error message; it's a "false success": the execution log says success, but nothing actually happened. I've really hit this — a workflow triggered by a chat command reported success in 0.14 seconds, with zero records imported. A flow that normally takes tens of minutes to hours finishing in seconds is broken. But n8n doesn't doubt itself; it just shows you the green checkmark. So someone had to watch the middle of the flow: did this step really run? Are the counts right? That someone was me.
 
-**Second, per-item AI judgment burns API quota.** A weekly event list runs to one or two hundred items. Asking AI item by item, "is this event suitable for foreign-language attendees?", burns quota fast; batching them makes formats drift and rows misalign. As I wrote in Day 28 last year: 30 seconds per record means 1,000 records take 500 minutes, and the API quota blows up too. To save money and stay stable, I'd rather scan titles and tick boxes myself. Scanning a couple hundred titles isn't hard; the hard part is that it comes back every week, stuck in the middle of the flow — if I don't tick, everything downstream stops.
+**Second, per-item AI judgment burns API quota.** A weekly event list runs to one or two hundred items. Asking AI item by item, "is this event suitable for foreign-language attendees?", burns quota fast; batching them makes formats drift and rows misalign. As I wrote in [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749) last year: 30 seconds per record means 1,000 records take 500 minutes, and the API quota blows up too. To save money and stay stable, I'd rather scan titles and tick boxes myself. Scanning a couple hundred titles isn't hard; the hard part is that it comes back every week, stuck in the middle of the flow — if I don't tick, everything downstream stops.
 
 So last year's state: machines did 70% of the grunt work; I did 30% — supervising, judging, finishing. Huge time saved, but a human was bolted into the middle of the production line.
 
@@ -236,7 +236,7 @@ Honestly, **almost everything n8n can do, Muse can do too**. Fetching data, clea
 
 The fix isn't a longer document; it's division of labor: deterministic parts go to n8n nodes (they don't zone out; hard-coded is hard-coded), uncertain parts go to the agent's judgment. Let each tool do what it's best at, and the whole stays stable.
 
-But let me say this up front too: if model costs keep falling and supported context (tokens) keeps growing, this balance will slowly tip. When that day comes, **division of labor like n8n's may gradually disappear** — not because it's bad, but because the premise of "hard-code the flow first, then execute" gets replaced by "state the goal, and the agent plans and executes itself." Last year in the Ironman series I wrote that in theory everything could go to an AI agent, but in practice not yet. A year on, my answer has become: most of it can; the rest depends on cost.
+But let me say this up front too: if model costs keep falling and supported context (tokens) keeps growing, this balance will slowly tip. When that day comes, **division of labor like n8n's may gradually disappear** — not because it's bad, but because the premise of "hard-code the flow first, then execute" gets replaced by "state the goal, and the agent plans and executes itself." Last year in the [Ironman series](https://ithelp.ithome.com.tw/m/users/20178495/ironman/8470) I wrote that in theory everything could go to an AI agent, but in practice not yet. A year on, my answer has become: most of it can; the rest depends on cost.
 
 Division of labor is a solution to cost, not a boundary of capability. When cost stops being the problem, the division retires.
 
@@ -257,7 +257,7 @@ I apply the same principle elsewhere: steps needing my authorization (logins, ap
 
 ## Closing
 
-In Day 28's afterword last year I wrote: n8n's value is that it isn't black-or-white 0 or 1; it doesn't have to be fully automated to be useful — half-automation already saves enormous time.
+In [Day 28](https://ithelp.ithome.com.tw/m/articles/10386749)'s afterword last year I wrote: n8n's value is that it isn't black-or-white 0 or 1; it doesn't have to be fully automated to be useful — half-automation already saves enormous time.
 
 This year I'll add a line: **an agent's value isn't replacing n8n either; it's covering n8n's weakest stretch — when something fails and nobody knows, and when judgment is needed and nobody dares let go.**
 
