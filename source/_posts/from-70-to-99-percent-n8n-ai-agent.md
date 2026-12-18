@@ -23,7 +23,7 @@ tags:
 
 大家好，我是 **Huanry（世和）**。
 
-我有一件做了十多年的事：每週整理台灣和越南的活動資訊，做成雙語週報分享出去。不是因為我擅長，是因為我愛參加活動，每天都在找，既然找了，乾脆分享。
+我有一件做了十多年的事：每週整理活動資訊，做成週報分享出去。之前主要是在上海，現在整理的是台灣和越南的活動，做成雙語週報。不是因為我擅長，是因為我愛參加活動，每天都在找，既然找了，乾脆分享。
 
 這件事的自動化，剛好走過三個階段：
 
@@ -154,7 +154,7 @@ tags:
 
 Hi, I'm **Huanry (Shih-Ho)**.
 
-There's something I've done for over a decade: every week I collect event information from Taiwan and Vietnam and share it as a bilingual weekly digest. Not because I'm good at it — because I love going to events, I'm always looking anyway, so I might as well share what I find.
+There's something I've done for over a decade: every week I collect event information and share it as a weekly digest. Earlier it was mainly Shanghai; now I cover Taiwan and Vietnam, as a bilingual digest. Not because I'm good at it — because I love going to events, I'm always looking anyway, so I might as well share what I find.
 
 Automating that job happened in three stages:
 
