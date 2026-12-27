@@ -6,7 +6,7 @@
 <title>021UP Studio — Websites, Content & Automation for Small Teams</title>
 <meta name="description" content="We build lead-collecting websites, content systems and workflow automation for small businesses and communities. Start with a fixed-price audit report.">
 <meta property="og:title" content="021UP Studio — Websites, Content & Automation">
-<meta property="og:description" content="Fixed-price packages. Clear scope. Pay in stages. Start with a US$99 audit report.">
+<meta property="og:description" content="Fixed-price packages. Clear scope. Pay in stages. See a free proposal preview, unlock the full plan for US$49.">
 <meta property="og:type" content="website">
 <style>
 :root{--ink:#17201b;--muted:#5b6a61;--bg:#f7f5ef;--card:#fff;--brand:#0e6b4f;--brand2:#0a4d38;--accent:#f2b33d;--line:#e3ded2;--radius:16px}
@@ -120,6 +120,11 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
 .procstrip .arr{color:var(--muted);font-weight:800}
 .case-banner{max-width:860px;margin:0 auto 30px}
 .case-banner .pipe{justify-content:center}
+
+.lockbox{border:1px dashed var(--line);border-radius:14px;padding:14px 16px;margin:14px 0;background:#fbfaf6}
+.lockbox .free{font-size:14px;margin:0 0 8px}
+.lockbox .blur{filter:blur(4px);user-select:none;color:var(--muted);font-size:14px;line-height:1.9;margin:0}
+.lockbox .unlock{margin-top:10px;font-weight:800;color:var(--brand);font-size:14px}
 </style>
 </head>
 <body>
@@ -211,9 +216,9 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
 const WEBHOOK = "https://n8n.021up.org/webhook/ai-studio-intake";
 const T = {
 en:{hero_h:"Websites, content and automation that save your team hours every week.",
-hero_p:"Fixed-price packages for small businesses and communities. Clear scope, staged payments, and a human who checks every delivery. Start small: a US$99 audit report shows exactly what to build first.",
-hero_btn1:"Start with the US$99 audit",hero_btn2:"See services",
-showcase_h:"What I can build for you",showcase_p:"Fixed-price packages. Tap one to see details and start.",chip1:"New lead captured",chip2:"Weekly report sent",
+hero_p:"Fixed-price packages for small businesses and communities. Clear scope, staged payments, and a human who checks every delivery. Start small: tell us the problem, see a free proposal preview, then unlock the full plan for US$49, credited toward the build.",
+hero_btn1:"Get my free preview",hero_btn2:"See services",
+lock_free:"Free preview: recommended direction · price range · timeline",lock_blur:"Step-by-step execution plan, fixed quote breakdown, deliverables list, materials checklist, risk notes and schedule…",lock_unlock:"Unlock full proposal · US$49 · credited toward the build",showcase_h:"What I can build for you",showcase_p:"Fixed-price packages. Tap one to see details and start.",chip1:"New lead captured",chip2:"Weekly report sent",
 stats:[["100+","events organised"],["3,000+","attendees reached"],["9+","years in community & marketing"],["3","languages: EN · VI · ZH"]],
 pipe:["Enquiry","Spreadsheet","Notification","Follow-up","Report"],
 t1:"Fixed price, clear scope",t2:"Pay in stages",t3:"EN · Tiếng Việt · 中文",t4:"Taipei · Ho Chi Minh City · Shanghai, working remotely worldwide",
@@ -232,32 +237,32 @@ foot_about:"About Huanry",
 pick:"Choose this",sending:"Sending…",ok:"Thank you. Your request is in.",case:"Case",next:"Next step",
 err:"The form could not be sent just now. Please email us instead:",copy:"Copy my request",
 services:[
- {id:"audit_report",tag:"Start here",name:"Automation Audit & Roadmap",desc:"We map your current workflow, rank what is worth automating, and give you a build plan with real prices.",items:["Workflow map + opportunity ranking","Build plan with fixed quotes","3-day delivery, written report"],price:"US$99",priceNote:"paid in full upfront · credited toward a build within 30 days",badge:"Best first step"},
+ {id:"audit_report",tag:"Start here",name:"Detailed Proposal",desc:"See a free preview first: the recommended direction, price range and timeline. Unlock the full proposal for US$49 when you want the details.",items:["Free preview: direction, price range, timeline","Unlocked: step-by-step plan + fixed quote","Unlocked: deliverables, materials needed, risks"],price:"US$49 to unlock",priceNote:"preview is free · unlock fee credited in full toward the build within 30 days",badge:"Best first step"},
  {id:"landing_page",tag:"Website",name:"Lead-Collecting Landing Page",desc:"One clear page that explains your offer and collects enquiries straight into your spreadsheet and inbox.",items:["Copywriting + design","Form connected to Sheets / email","Share image + basic SEO","2 revision rounds"],price:"from US$399",priceNote:"50% to start · 5–7 days"},
  {id:"workflow_automation",tag:"Automation",name:"Workflow Automation Build",desc:"Connect the tools you already use: forms, CRM, chat, spreadsheets, reports. Repetitive work runs itself.",items:["Lead intake & follow-up","Automatic reports & reminders","Content collection to publishing"],price:"from US$599",priceNote:"per workflow · after audit · care from US$99/mo"},
  {id:"reply_assistant",tag:"Customer replies",name:"Customer Reply Assistant",desc:"Answers your most common questions from your own FAQ and documents, collects leads, and hands over to a human when unsure.",items:["Trained on your own materials","Website / Messenger / Zalo options","Human handover, no made-up answers"],price:"from US$499",priceNote:"after audit · care from US$99/mo"},
  {id:"content_engine",tag:"Content",name:"Content Engine",desc:"A steady stream of posts and a newsletter, researched and produced for you every month.",items:["12 posts with visuals / month","1 newsletter or weekly digest","EN / VI / ZH versions available"],price:"from US$199/mo",priceNote:"first month upfront · cancel anytime"},
  {id:"brand_deck",tag:"Design",name:"Brand & Deck Kit",desc:"A clean starter identity and a company deck you can actually send to clients and partners.",items:["Logo concepts, 3 directions","Social media templates","10-slide company deck"],price:"from US$299",priceNote:"50% to start · 7 days · trademark check is yours"}],
 steps:[["Tell us the problem","Fill in the form. Two minutes, no call required."],
-["Get a written proposal","Scope, price, timeline and the first payment stage, within one business day."],
-["Pay stage one, we build","Audit report, deposit, or first month. Work starts when payment is confirmed."],
+["See a free preview","Recommended direction, price range and timeline, within one business day."],
+["Unlock the full proposal","US$49 unlocks the detailed plan and fixed quote, credited toward the build. Then pay stage one to start."],
 ["Review, then launch","You review a preview, we revise within the agreed rounds, final payment, then handover and optional monthly care."]],
 cases:[["Community weekly highlights","Every week, events across Taiwan and Vietnam are collected, classified and published as bilingual highlights, with covers and distribution handled by the system."],
 ["Namecard to follow-up","A photo of a namecard becomes a stored contact, an archived image and a greeting email, with a notification to the owner."],
 ["News to content pipeline","Vietnam business news is collected daily, organised, turned into publishable material, and performance is reported back every week."]],
-pay:[["Audit report","US$99 upfront. Credited in full toward a build signed within 30 days."],
+pay:[["Detailed proposal","Preview free. US$49 unlocks the full plan and fixed quote, credited in full toward a build signed within 30 days."],
 ["Standard packages","50% deposit to start, balance before final files or launch. Two revision rounds included."],
 ["Automation builds","40% to start, 40% on test version, 20% on launch acceptance."],
 ["Monthly care / content","Paid monthly in advance. Cancel the next month anytime."]],
 budgets:["Under US$200","US$200–500","US$500–1,500","US$1,500–5,000","Over US$5,000","Not sure yet"],
-faq:[["Do I need to know what to automate?","No. That is what the US$99 audit is for: we look at how you work today and rank the opportunities by time saved and cost."],
+faq:[["Do I need to know what to automate?","No. That is what the free preview is for: we look at how you work today and show the recommended direction and price range. The US$49 unlock gives the detailed plan, and is credited toward the build."],
 ["What if my project is bigger than these packages?","Tell us in the form. We will scope it in stages, and bring in a software partner for parts beyond a small studio, with prices agreed before work starts."],
 ["Who owns the website, files and accounts?","You do. Domains, tools and data stay on your accounts wherever possible, and final files are handed over after final payment."],
 ["How fast do you reply?","Within one business day, in English, Vietnamese or Chinese."]]},
 vi:{hero_h:"Website, nội dung và tự động hoá giúp đội của bạn tiết kiệm nhiều giờ mỗi tuần.",
-hero_p:"Gói giá cố định cho doanh nghiệp nhỏ và cộng đồng. Phạm vi rõ ràng, thanh toán theo giai đoạn, và luôn có người kiểm tra trước khi bàn giao. Bắt đầu nhỏ: báo cáo rà soát US$99 cho bạn biết nên làm gì trước.",
-hero_btn1:"Bắt đầu với báo cáo US$99",hero_btn2:"Xem dịch vụ",
-showcase_h:"Tôi có thể làm gì cho bạn",showcase_p:"Gói giá cố định. Chạm vào để xem chi tiết và bắt đầu.",chip1:"Khách mới đã ghi nhận",chip2:"Báo cáo tuần đã gửi",
+hero_p:"Gói giá cố định cho doanh nghiệp nhỏ và cộng đồng. Phạm vi rõ ràng, thanh toán theo giai đoạn, và luôn có người kiểm tra trước khi bàn giao. Bắt đầu nhỏ: kể vấn đề, xem trước đề xuất miễn phí, rồi mở khóa kế hoạch đầy đủ với US$49, trừ vào dự án.",
+hero_btn1:"Xem trước miễn phí",hero_btn2:"Xem dịch vụ",
+lock_free:"Xem trước miễn phí: hướng đề xuất · khoảng giá · thời gian",lock_blur:"Kế hoạch thực hiện từng bước, bảng báo giá cố định, danh sách bàn giao, tài liệu cần chuẩn bị, rủi ro và lịch trình…",lock_unlock:"Mở khóa đề xuất đầy đủ · US$49 · trừ vào dự án",showcase_h:"Tôi có thể làm gì cho bạn",showcase_p:"Gói giá cố định. Chạm vào để xem chi tiết và bắt đầu.",chip1:"Khách mới đã ghi nhận",chip2:"Báo cáo tuần đã gửi",
 stats:[["100+","sự kiện đã tổ chức"],["3,000+","người tham dự"],["9+","năm cộng đồng & marketing"],["3","ngôn ngữ: EN · VI · ZH"]],
 pipe:["Yêu cầu","Bảng tính","Thông báo","Chăm sóc","Báo cáo"],
 t1:"Giá cố định, phạm vi rõ",t2:"Thanh toán theo giai đoạn",t3:"EN · Tiếng Việt · 中文",t4:"Đài Bắc · TP.HCM · Thượng Hải, làm việc từ xa toàn cầu",
@@ -276,32 +281,32 @@ foot_about:"Về Huanry",
 pick:"Chọn gói này",sending:"Đang gửi…",ok:"Cảm ơn bạn. Yêu cầu đã được ghi nhận.",case:"Mã hồ sơ",next:"Bước tiếp theo",
 err:"Biểu mẫu chưa gửi được. Vui lòng email cho chúng tôi:",copy:"Sao chép yêu cầu",
 services:[
- {id:"audit_report",tag:"Bắt đầu tại đây",name:"Rà soát & Lộ trình Tự động hoá",desc:"Chúng tôi vẽ lại quy trình hiện tại, xếp hạng việc đáng tự động hoá, và đưa kế hoạch xây dựng với giá thật.",items:["Bản đồ quy trình + xếp hạng cơ hội","Kế hoạch xây dựng, báo giá cố định","Báo cáo văn bản trong 3 ngày"],price:"US$99",priceNote:"thanh toán trước · trừ vào dự án xây dựng trong 30 ngày",badge:"Bước đầu tốt nhất"},
+ {id:"audit_report",tag:"Bắt đầu tại đây",name:"Đề xuất chi tiết",desc:"Xem trước miễn phí: hướng đề xuất, khoảng giá và thời gian. Mở khóa đề xuất đầy đủ với US$49 khi bạn muốn chi tiết.",items:["Xem trước miễn phí: hướng, khoảng giá, thời gian","Mở khóa: kế hoạch từng bước + báo giá cố định","Mở khóa: bàn giao, tài liệu cần, rủi ro"],price:"US$49 mở khóa",priceNote:"xem trước miễn phí · phí mở khóa trừ toàn bộ vào dự án trong 30 ngày",badge:"Bước đầu tốt nhất"},
  {id:"landing_page",tag:"Website",name:"Landing Page Thu Khách Hàng",desc:"Một trang rõ ràng giới thiệu dịch vụ và thu yêu cầu thẳng vào bảng tính và hộp thư của bạn.",items:["Viết nội dung + thiết kế","Biểu mẫu nối Sheets / email","Ảnh chia sẻ + SEO cơ bản","2 vòng chỉnh sửa"],price:"từ US$399",priceNote:"50% để bắt đầu · 5–7 ngày"},
  {id:"workflow_automation",tag:"Tự động hoá",name:"Xây dựng Tự động hoá Quy trình",desc:"Kết nối công cụ bạn đang dùng: biểu mẫu, CRM, chat, bảng tính, báo cáo. Việc lặp lại tự chạy.",items:["Thu khách & chăm sóc tự động","Báo cáo & nhắc việc tự động","Thu thập nội dung đến xuất bản"],price:"từ US$599",priceNote:"mỗi quy trình · sau rà soát · bảo trì từ US$99/tháng"},
  {id:"reply_assistant",tag:"Trả lời khách",name:"Trợ lý Trả lời Khách Hàng",desc:"Trả lời câu hỏi thường gặp từ chính FAQ và tài liệu của bạn, thu thông tin khách, chuyển cho người thật khi chưa chắc.",items:["Học từ tài liệu của bạn","Website / Messenger / Zalo","Chuyển người thật, không bịa câu trả lời"],price:"từ US$499",priceNote:"sau rà soát · bảo trì từ US$99/tháng"},
  {id:"content_engine",tag:"Nội dung",name:"Cỗ máy Nội dung",desc:"Bài đăng đều đặn và bản tin, được nghiên cứu và sản xuất cho bạn mỗi tháng.",items:["12 bài kèm hình / tháng","1 bản tin hoặc tổng hợp tuần","Có bản EN / VI / ZH"],price:"từ US$199/tháng",priceNote:"thanh toán tháng đầu · huỷ bất cứ lúc nào"},
  {id:"brand_deck",tag:"Thiết kế",name:"Bộ Thương hiệu & Hồ sơ",desc:"Nhận diện khởi đầu gọn gàng và bộ hồ sơ công ty gửi được cho khách và đối tác.",items:["Ý tưởng logo, 3 hướng","Mẫu mạng xã hội","Hồ sơ công ty 10 trang"],price:"từ US$299",priceNote:"50% để bắt đầu · 7 ngày · kiểm tra thương hiệu do bạn thực hiện"}],
 steps:[["Kể vấn đề","Điền biểu mẫu. Hai phút, không cần gọi điện."],
-["Nhận đề xuất văn bản","Phạm vi, giá, thời gian và giai đoạn thanh toán đầu, trong một ngày làm việc."],
-["Thanh toán giai đoạn một","Báo cáo rà soát, đặt cọc, hoặc tháng đầu. Xác nhận thanh toán là bắt đầu."],
+["Xem trước miễn phí","Hướng đề xuất, khoảng giá và thời gian, trong một ngày làm việc."],
+["Mở khóa đề xuất đầy đủ","US$49 mở kế hoạch chi tiết và báo giá cố định, trừ vào dự án. Sau đó thanh toán giai đoạn một để bắt đầu."],
 ["Duyệt rồi ra mắt","Bạn xem bản thử, chỉnh sửa trong số vòng đã thỏa thuận, thanh toán cuối, bàn giao và bảo trì hàng tháng nếu muốn."]],
 cases:[["Tổng hợp sự kiện cộng đồng hàng tuần","Mỗi tuần, sự kiện tại Đài Loan và Việt Nam được thu thập, phân loại và xuất bản song ngữ, kèm ảnh bìa và phân phối tự động."],
 ["Danh thiếp thành chăm sóc khách","Ảnh danh thiếp thành liên hệ đã lưu, hình ảnh lưu trữ và email chào hỏi, kèm thông báo cho chủ sở hữu."],
 ["Tin tức thành nội dung","Tin kinh doanh Việt Nam được thu thập hàng ngày, sắp xếp, thành nội dung xuất bản, và hiệu quả được báo cáo mỗi tuần."]],
-pay:[["Báo cáo rà soát","US$99 thanh toán trước. Trừ toàn bộ vào dự án ký trong 30 ngày."],
+pay:[["Đề xuất chi tiết","Xem trước miễn phí. US$49 mở kế hoạch đầy đủ và báo giá cố định, trừ toàn bộ vào dự án ký trong 30 ngày."],
 ["Gói tiêu chuẩn","Đặt cọc 50% để bắt đầu, phần còn lại trước khi giao file cuối hoặc ra mắt. Gồm 2 vòng chỉnh sửa."],
 ["Dự án tự động hoá","40% bắt đầu, 40% bản thử, 20% nghiệm thu ra mắt."],
 ["Bảo trì / nội dung hàng tháng","Thanh toán trước mỗi tháng. Huỷ tháng sau bất cứ lúc nào."]],
 budgets:["Dưới US$200","US$200–500","US$500–1,500","US$1,500–5,000","Trên US$5,000","Chưa chắc"],
-faq:[["Tôi có cần biết nên tự động hoá gì không?","Không. Đó là việc của báo cáo US$99: chúng tôi xem cách bạn làm việc hôm nay và xếp hạng cơ hội theo thời gian tiết kiệm và chi phí."],
+faq:[["Tôi có cần biết nên tự động hoá gì không?","Không. Đó là việc của bản xem trước miễn phí: chúng tôi xem cách bạn làm việc và đưa hướng đề xuất cùng khoảng giá. US$49 mở kế hoạch chi tiết và được trừ vào dự án."],
 ["Dự án lớn hơn các gói này thì sao?","Cứ ghi trong biểu mẫu. Chúng tôi chia giai đoạn, và mời đối tác phần mềm cho phần vượt quá studio nhỏ, giá thỏa thuận trước khi làm."],
 ["Ai sở hữu website, file và tài khoản?","Bạn. Tên miền, công cụ và dữ liệu nằm trên tài khoản của bạn khi có thể, file cuối bàn giao sau thanh toán cuối."],
 ["Phản hồi nhanh thế nào?","Trong một ngày làm việc, bằng tiếng Anh, tiếng Việt hoặc tiếng Trung."]]},
 zh:{hero_h:"幫你的團隊每週省下好幾小時的網站、內容與自動化。",
-hero_p:"給小型企業與社群的固定價格方案。範圍寫清楚、分階段付款、每份交付都有人檢查。先從小開始：US$99 盤點報告告訴你先做什麼最划算。",
-hero_btn1:"從 US$99 盤點報告開始",hero_btn2:"看服務",
-showcase_h:"我可以幫你做這些案子",showcase_p:"固定價格方案，點任一項看細節、直接開始。",chip1:"新名單已收集",chip2:"週報已寄出",
+hero_p:"給小型企業與社群的固定價格方案。範圍寫清楚、分階段付款、每份交付都有人檢查。先從小開始：告訴我們問題，先看免費提案預覽，想看完整計畫再用 US$49 解鎖，執行時全額折抵。",
+hero_btn1:"先看免費預覽",hero_btn2:"看服務",
+lock_free:"免費預覽：建議方向 · 價格區間 · 時程",lock_blur:"逐步執行計畫、固定報價明細、交付清單、需備資料、風險說明與排程……",lock_unlock:"解鎖完整提案 · US$49 · 執行時全額折抵",showcase_h:"我可以幫你做這些案子",showcase_p:"固定價格方案，點任一項看細節、直接開始。",chip1:"新名單已收集",chip2:"週報已寄出",
 stats:[["100+","場活動經驗"],["3,000+","位參與者"],["9+","年社群與行銷"],["3","種語言 EN · VI · ZH"]],
 pipe:["詢問進來","試算表","即時通知","自動跟進","成效報表"],
 t1:"固定價格，範圍清楚",t2:"分階段付款",t3:"EN · Tiếng Việt · 中文",t4:"台北 · 胡志明市 · 上海，遠端服務全球",
@@ -320,25 +325,25 @@ foot_about:"關於 Huanry",
 pick:"選這個",sending:"送出中…",ok:"謝謝，需求已收到。",case:"案件編號",next:"下一步",
 err:"表單暫時送不出去，請直接寄信給我們：",copy:"複製我的需求",
 services:[
- {id:"audit_report",tag:"從這裡開始",name:"自動化盤點與路線圖",desc:"盤點你現在的流程、排序值得自動化的事，給你一份含真實報價的建置計畫。",items:["流程圖 + 機會排序","建置計畫與固定報價","3 天交付書面報告"],price:"US$99",priceNote:"全額先付 · 30 天內建置可全額折抵",badge:"最佳第一步"},
+ {id:"audit_report",tag:"從這裡開始",name:"詳細提案",desc:"先看免費預覽：建議方向、價格區間與時程。想看細節再用 US$49 解鎖完整提案。",items:["免費預覽：方向、價格區間、時程","解鎖後：逐步執行計畫 + 固定報價","解鎖後：交付清單、需備資料、風險說明"],price:"US$49 解鎖",priceNote:"預覽免費 · 解鎖費 30 天內執行全額折抵",badge:"最佳第一步"},
  {id:"landing_page",tag:"網站",name:"收名單一頁網站",desc:"一頁講清你的服務，詢問直接進你的試算表與信箱。",items:["文案 + 設計","表單串接 Sheets / email","分享圖 + 基本 SEO","含 2 次修改"],price:"US$399 起",priceNote:"50% 訂金開工 · 5–7 天"},
  {id:"workflow_automation",tag:"自動化",name:"工作流程自動化建置",desc:"串起你正在用的工具：表單、CRM、聊天、試算表、報表。重複工作自己跑。",items:["名單收集與自動跟進","自動報表與提醒","內容蒐集到發佈"],price:"US$599 起",priceNote:"每條流程 · 盤點後報價 · 維護 US$99/月起"},
  {id:"reply_assistant",tag:"客戶回覆",name:"客戶回覆助理",desc:"用你自己的 FAQ 與文件回答常見問題、收集名單，不確定時轉真人。",items:["以你的資料為準","網站 / Messenger / Zalo","轉真人，不編造答案"],price:"US$499 起",priceNote:"盤點後建置 · 維護 US$99/月起"},
  {id:"content_engine",tag:"內容",name:"內容引擎",desc:"每月穩定產出貼文與電子報，研究與製作都幫你做好。",items:["每月 12 篇貼文加圖","1 期電子報或週報整理","可做 EN / VI / ZH 版本"],price:"US$199/月起",priceNote:"首月先付 · 隨時可取消下個月"},
  {id:"brand_deck",tag:"設計",name:"品牌與簡報包",desc:"乾淨的起步識別，加一份真的能寄給客戶與夥伴的公司簡報。",items:["Logo 概念 3 個方向","社群媒體模板","10 頁公司簡報"],price:"US$299 起",priceNote:"50% 訂金開工 · 7 天 · 商標查核由你負責"}],
 steps:[["告訴我們問題","填表就好，兩分鐘，不用先開會。"],
-["收到書面提案","範圍、價格、時程與第一階段付款，一個工作天內。"],
-["付第一階段，開始做","盤點報告、訂金或首月費用。付款確認就開工。"],
+["先看免費預覽","建議方向、價格區間與時程，一個工作天內。"],
+["解鎖完整提案","US$49 解鎖詳細計畫與固定報價，執行時折抵。再付第一階段開工。"],
 ["檢查後上線","你看預覽、在約定次數內修改、付尾款、交檔，可加月維護。"]],
 cases:[["社群每週活動精選","每週蒐集台灣與越南活動、分類、做成雙語精選並發佈，封面與分發由系統處理。"],
 ["名片變跟進","拍一張名片，變成已儲存聯絡人、歸檔圖片與問候信，並通知本人。"],
 ["新聞變內容管線","每天蒐集越南商業新聞、整理成可發佈素材，每週回報成效。"]],
-pay:[["盤點報告","US$99 先付。30 天內簽建置，全額折抵。"],
+pay:[["詳細提案","預覽免費。US$49 解鎖完整計畫與固定報價，30 天內簽約執行全額折抵。"],
 ["標準方案","50% 訂金開工，尾款在交原始檔或上線前付清。含 2 次修改。"],
 ["自動化建置","40% 開工、40% 測試版、20% 上線驗收。"],
 ["月維護 / 內容","每月先付，下個月隨時可取消。"]],
 budgets:["US$200 以下","US$200–500","US$500–1,500","US$1,500–5,000","US$5,000 以上","還不確定"],
-faq:[["我需要先知道要自動化什麼嗎？","不用。那正是 US$99 盤點報告的工作：看你現在怎麼工作，依省下時間與成本排序機會。"],
+faq:[["我需要先知道要自動化什麼嗎？","不用。那正是免費預覽的工作：看你現在怎麼工作，給建議方向與價格區間。US$49 解鎖詳細計畫，執行時折抵。"],
 ["案子比這些方案大怎麼辦？","寫在表單裡。我們會分階段規劃，超出小工作室範圍的部分找軟體夥伴配合，價格先談好才開工。"],
 ["網站、檔案與帳號歸誰？","歸你。網域、工具與資料盡量放在你的帳號，原始檔在尾款後交付。"],
 ["回覆速度多快？","一個工作天內，英文、越南文或中文都可以。"]]}
@@ -381,7 +386,7 @@ document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on", b.
 
     <div class="card ${s.badge?"featured":""}">${s.badge?`<span class="badge">${s.badge}</span>`:""}
       <div class="icon">${ICONS[s.id]||""}</div><span class="tag">${s.tag}</span><h3>${s.name}</h3><p>${s.desc}</p>
-      <ul>${s.items.map(i=>`<li>${i}</li>`).join("")}</ul>
+      <ul>${s.items.map(i=>`<li>${i}</li>`).join("")}</ul>${s.id==="audit_report"?`<div class="lockbox"><p class="free">${d.lock_free}</p><p class="blur">${d.lock_blur}</p><div class="unlock">${d.lock_unlock}</div></div>`:""}
       <div class="price"><b>${s.price}</b><small>${s.priceNote}</small></div>
       <button class="btn pick" data-service="${s.id}">${d.pick} →</button>
     </div>`).join("");
