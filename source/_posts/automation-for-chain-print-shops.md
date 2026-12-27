@@ -1,5 +1,5 @@
 ---
-title: "Automation for a Chain of Print Shops: Three Practical Cases, and What a Consultant Actually Helps With"
+title: "Automation for a Chain of Print Shops"
 date: 2026-12-27 11:33:00
 coverWidth: 1200
 coverHeight: 630
