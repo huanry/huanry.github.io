@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>021UP Studio — Websites, Content & Automation for Small Teams</title>
+<meta name="description" content="We build lead-collecting websites, content systems and workflow automation for small businesses and communities. Start with a fixed-price audit report.">
+<meta property="og:title" content="021UP Studio — Websites, Content & Automation">
+<meta property="og:description" content="Fixed-price packages. Clear scope. Pay in stages. Start with a US$99 audit report.">
+<meta property="og:type" content="website">
+<style>
+:root{--ink:#17201b;--muted:#5b6a61;--bg:#f7f5ef;--card:#fff;--brand:#0e6b4f;--brand2:#0a4d38;--accent:#f2b33d;--line:#e3ded2;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans TC","Noto Sans Vietnamese",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(247,245,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;letter-spacing:.2px}.logo span{color:var(--brand)}
+.lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
+.lang button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.hero{padding:64px 0 40px;text-align:left}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;margin:0 0 16px;max-width:760px}
+.hero p{font-size:18px;color:var(--muted);max-width:680px;margin:0 0 24px}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:16px}
+.btn:hover{background:var(--brand2)}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand);margin-left:10px}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.trust span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted)}
+section{padding:44px 0}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.card .tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.card h3{margin:8px 0 8px;font-size:20px}
+.card p{color:var(--muted);margin:0 0 14px;font-size:15px}
+.card ul{margin:0 0 18px;padding-left:18px;font-size:15px}
+.card li{margin:4px 0}
+.price{margin-top:auto;font-size:15px}.price b{font-size:24px}
+.price small{color:var(--muted);display:block}
+.card .btn{margin-top:14px;text-align:center}
+.card.featured{border:2px solid var(--brand);position:relative}
+.badge{position:absolute;top:-13px;left:20px;background:var(--accent);color:#231a05;font-size:12px;font-weight:800;padding:3px 12px;border-radius:999px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.step::before{counter-increment:step;content:counter(step);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;align-items:center;justify-content:center;font-weight:800;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.case{background:var(--brand2);color:#eaf4ef;border-radius:var(--radius);padding:24px}
+.case h3{margin:0 0 8px;color:#fff}.case p{margin:0;font-size:15px;color:#cfe5da}
+.pay{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.pay table{width:100%;border-collapse:collapse;font-size:15px}
+.pay td,.pay th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.pay tr:last-child td{border-bottom:0}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}.btn.ghost{margin:10px 0 0}}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.full{grid-column:1/-1}
+.hp{position:absolute;left:-9999px;opacity:0;height:0}
+.note{font-size:14px;color:var(--muted)}
+#result{display:none;margin-top:18px;padding:18px;border-radius:12px;background:#e8f4ee;border:1px solid #bfe0cf}
+#result.err{background:#fdeeee;border-color:#f3c2c2}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);font-size:14px}
+footer a{color:var(--brand)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">021UP <span>Studio</span></div>
+  <div class="lang">
+    <button data-lang="en" class="on">EN</button>
+    <button data-lang="vi">Tiếng Việt</button>
+    <button data-lang="zh">中文</button>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1 data-i="hero_h"></h1>
+    <p data-i="hero_p"></p>
+    <a class="btn" href="#start" data-i="hero_btn1"></a>
+    <a class="btn ghost" href="#services" data-i="hero_btn2"></a>
+    <div class="trust">
+      <span data-i="t1"></span><span data-i="t2"></span><span data-i="t3"></span><span data-i="t4"></span>
+    </div>
+  </div>
+
+  <section id="services">
+    <h2 data-i="svc_h"></h2><p class="sub" data-i="svc_p"></p>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section>
+    <h2 data-i="how_h"></h2><p class="sub" data-i="how_p"></p>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section>
+    <h2 data-i="proof_h"></h2><p class="sub" data-i="proof_p"></p>
+    <div class="cases" id="cases"></div>
+  </section>
+
+  <section>
+    <h2 data-i="pay_h"></h2><p class="sub" data-i="pay_p"></p>
+    <div class="pay"><table id="paytable"></table></div>
+  </section>
+
+  <section id="start">
+    <h2 data-i="form_h"></h2><p class="sub" data-i="form_p"></p>
+    <form id="intake">
+      <div class="fgrid">
+        <div><label data-i="f_name"></label><input name="name" required autocomplete="name"></div>
+        <div><label data-i="f_email"></label><input name="email" type="email" required autocomplete="email"></div>
+        <div><label data-i="f_company"></label><input name="company" autocomplete="organization"></div>
+        <div><label data-i="f_country"></label><input name="country" autocomplete="country-name"></div>
+        <div><label data-i="f_service"></label><select name="service" id="serviceSel" required></select></div>
+        <div><label data-i="f_budget"></label><select name="budget" id="budgetSel"></select></div>
+        <div><label data-i="f_deadline"></label><input name="deadline" type="date"></div>
+        <div><label data-i="f_tools"></label><input name="tools" placeholder="Google Sheets, Zalo, Notion, WordPress…"></div>
+        <div class="full"><label data-i="f_goal"></label><textarea name="goal" rows="4" required></textarea></div>
+        <div class="full"><label data-i="f_links"></label><input name="links" placeholder="https://…"></div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <p class="note" data-i="form_note"></p>
+      <button class="btn" type="submit" id="submitBtn" data-i="f_submit"></button>
+      <div id="result"></div>
+    </form>
+  </section>
+
+  <section>
+    <h2 data-i="faq_h"></h2>
+    <div id="faq"></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>021UP Studio</b> · <span data-i="foot_p"></span></p>
+  <p><a href="https://huanry.psce.pw/intro-page" target="_blank" rel="noopener" data-i="foot_about"></a> · <a href="mailto:huanry@021up.org">huanry@021up.org</a> · Ho Chi Minh City / Remote</p>
+</div></footer>
+
+<script>
+const WEBHOOK = "https://n8n.021up.org/webhook/ai-studio-intake";
+const T = {
+en:{hero_h:"Websites, content and automation that save your team hours every week.",
+hero_p:"Fixed-price packages for small businesses and communities. Clear scope, staged payments, and a human who checks every delivery. Start small: a US$99 audit report shows exactly what to build first.",
+hero_btn1:"Start with the US$99 audit",hero_btn2:"See services",
+t1:"Fixed price, clear scope",t2:"Pay in stages",t3:"EN · Tiếng Việt · 中文",t4:"Based in Ho Chi Minh City, working worldwide",
+svc_h:"Services",svc_p:"Pick a package, or tell us your problem and we will recommend the smallest useful first step. Prices in USD; tool and domain costs are paid on your own accounts.",
+how_h:"How it works",how_p:"No free consulting calls that go nowhere. Every project starts with a written scope and a first payment.",
+proof_h:"Systems we already run every week",proof_p:"The same systems, adapted to your business.",
+pay_h:"Staged payments",pay_p:"You always know what the next payment buys. Work starts after the first payment is confirmed.",
+form_h:"Tell us what you need",form_p:"Two minutes. We reply within one business day with a short proposal and a payment link for the first stage.",
+f_name:"Your name *",f_email:"Email *",f_company:"Company / brand",f_country:"Country",
+f_service:"Service *",f_budget:"Budget",f_deadline:"Ideal deadline",f_tools:"Tools you already use",
+f_goal:"What do you want to achieve? What is slow or manual today? *",f_links:"Links (website, social, examples)",
+form_note:"Your details are only used to reply to this request. No spam, no sharing.",
+f_submit:"Send request",faq_h:"Questions",
+foot_p:"Websites, content and workflow automation by Huanry, founder of 021UP.Org.",
+foot_about:"About Huanry",
+pick:"Choose this",sending:"Sending…",ok:"Thank you. Your request is in.",case:"Case",next:"Next step",
+err:"The form could not be sent just now. Please email us instead:",copy:"Copy my request",
+services:[
+ {id:"audit_report",tag:"Start here",name:"Automation Audit & Roadmap",desc:"We map your current workflow, rank what is worth automating, and give you a build plan with real prices.",items:["Workflow map + opportunity ranking","Build plan with fixed quotes","3-day delivery, written report"],price:"US$99",priceNote:"paid in full upfront · credited toward a build within 30 days",badge:"Best first step"},
+ {id:"landing_page",tag:"Website",name:"Lead-Collecting Landing Page",desc:"One clear page that explains your offer and collects enquiries straight into your spreadsheet and inbox.",items:["Copywriting + design","Form connected to Sheets / email","Share image + basic SEO","2 revision rounds"],price:"from US$399",priceNote:"50% to start · 5–7 days"},
+ {id:"workflow_automation",tag:"Automation",name:"Workflow Automation Build",desc:"Connect the tools you already use: forms, CRM, chat, spreadsheets, reports. Repetitive work runs itself.",items:["Lead intake & follow-up","Automatic reports & reminders","Content collection to publishing"],price:"from US$599",priceNote:"per workflow · after audit · care from US$99/mo"},
+ {id:"reply_assistant",tag:"Customer replies",name:"Customer Reply Assistant",desc:"Answers your most common questions from your own FAQ and documents, collects leads, and hands over to a human when unsure.",items:["Trained on your own materials","Website / Messenger / Zalo options","Human handover, no made-up answers"],price:"from US$499",priceNote:"after audit · care from US$99/mo"},
+ {id:"content_engine",tag:"Content",name:"Content Engine",desc:"A steady stream of posts and a newsletter, researched and produced for you every month.",items:["12 posts with visuals / month","1 newsletter or weekly digest","EN / VI / ZH versions available"],price:"from US$199/mo",priceNote:"first month upfront · cancel anytime"},
+ {id:"brand_deck",tag:"Design",name:"Brand & Deck Kit",desc:"A clean starter identity and a company deck you can actually send to clients and partners.",items:["Logo concepts, 3 directions","Social media templates","10-slide company deck"],price:"from US$299",priceNote:"50% to start · 7 days · trademark check is yours"}],
+steps:[["Tell us the problem","Fill in the form. Two minutes, no call required."],
+["Get a written proposal","Scope, price, timeline and the first payment stage, within one business day."],
+["Pay stage one, we build","Audit report, deposit, or first month. Work starts when payment is confirmed."],
+["Review, then launch","You review a preview, we revise within the agreed rounds, final payment, then handover and optional monthly care."]],
+cases:[["Community weekly highlights","Every week, events across Taiwan and Vietnam are collected, classified and published as bilingual highlights, with covers and distribution handled by the system."],
+["Namecard to follow-up","A photo of a namecard becomes a stored contact, an archived image and a greeting email, with a notification to the owner."],
+["News to content pipeline","Vietnam business news is collected daily, organised, turned into publishable material, and performance is reported back every week."]],
+pay:[["Audit report","US$99 upfront. Credited in full toward a build signed within 30 days."],
+["Standard packages","50% deposit to start, balance before final files or launch. Two revision rounds included."],
+["Automation builds","40% to start, 40% on test version, 20% on launch acceptance."],
+["Monthly care / content","Paid monthly in advance. Cancel the next month anytime."]],
+budgets:["Under US$200","US$200–500","US$500–1,500","US$1,500–5,000","Over US$5,000","Not sure yet"],
+faq:[["Do I need to know what to automate?","No. That is what the US$99 audit is for: we look at how you work today and rank the opportunities by time saved and cost."],
+["What if my project is bigger than these packages?","Tell us in the form. We will scope it in stages, and bring in a software partner for parts beyond a small studio, with prices agreed before work starts."],
+["Who owns the website, files and accounts?","You do. Domains, tools and data stay on your accounts wherever possible, and final files are handed over after final payment."],
+["How fast do you reply?","Within one business day, in English, Vietnamese or Chinese."]]},
+vi:{hero_h:"Website, nội dung và tự động hoá giúp đội của bạn tiết kiệm nhiều giờ mỗi tuần.",
+hero_p:"Gói giá cố định cho doanh nghiệp nhỏ và cộng đồng. Phạm vi rõ ràng, thanh toán theo giai đoạn, và luôn có người kiểm tra trước khi bàn giao. Bắt đầu nhỏ: báo cáo rà soát US$99 cho bạn biết nên làm gì trước.",
+hero_btn1:"Bắt đầu với báo cáo US$99",hero_btn2:"Xem dịch vụ",
+t1:"Giá cố định, phạm vi rõ",t2:"Thanh toán theo giai đoạn",t3:"EN · Tiếng Việt · 中文",t4:"Tại TP.HCM, làm việc toàn cầu",
+svc_h:"Dịch vụ",svc_p:"Chọn một gói, hoặc kể vấn đề của bạn, chúng tôi đề xuất bước đầu tiên nhỏ nhất mà hiệu quả. Giá USD; chi phí công cụ và tên miền do tài khoản của bạn chi trả.",
+how_h:"Cách làm việc",how_p:"Không tư vấn miễn phí kéo dài. Mỗi dự án bắt đầu bằng phạm vi bằng văn bản và khoản thanh toán đầu tiên.",
+proof_h:"Hệ thống chúng tôi đang vận hành mỗi tuần",proof_p:"Cùng hệ thống đó, điều chỉnh cho doanh nghiệp của bạn.",
+pay_h:"Thanh toán theo giai đoạn",pay_p:"Bạn luôn biết khoản thanh toán tiếp theo mua điều gì. Công việc bắt đầu sau khi xác nhận thanh toán đầu tiên.",
+form_h:"Cho chúng tôi biết bạn cần gì",form_p:"Hai phút. Chúng tôi phản hồi trong một ngày làm việc với đề xuất ngắn và liên kết thanh toán cho giai đoạn đầu.",
+f_name:"Tên của bạn *",f_email:"Email *",f_company:"Công ty / thương hiệu",f_country:"Quốc gia",
+f_service:"Dịch vụ *",f_budget:"Ngân sách",f_deadline:"Hạn mong muốn",f_tools:"Công cụ bạn đang dùng",
+f_goal:"Bạn muốn đạt điều gì? Việc gì đang chậm hoặc làm thủ công? *",f_links:"Liên kết (website, mạng xã hội, ví dụ)",
+form_note:"Thông tin chỉ dùng để phản hồi yêu cầu này. Không spam, không chia sẻ.",
+f_submit:"Gửi yêu cầu",faq_h:"Câu hỏi thường gặp",
+foot_p:"Website, nội dung và tự động hoá quy trình bởi Huanry, nhà sáng lập 021UP.Org.",
+foot_about:"Về Huanry",
+pick:"Chọn gói này",sending:"Đang gửi…",ok:"Cảm ơn bạn. Yêu cầu đã được ghi nhận.",case:"Mã hồ sơ",next:"Bước tiếp theo",
+err:"Biểu mẫu chưa gửi được. Vui lòng email cho chúng tôi:",copy:"Sao chép yêu cầu",
+services:[
+ {id:"audit_report",tag:"Bắt đầu tại đây",name:"Rà soát & Lộ trình Tự động hoá",desc:"Chúng tôi vẽ lại quy trình hiện tại, xếp hạng việc đáng tự động hoá, và đưa kế hoạch xây dựng với giá thật.",items:["Bản đồ quy trình + xếp hạng cơ hội","Kế hoạch xây dựng, báo giá cố định","Báo cáo văn bản trong 3 ngày"],price:"US$99",priceNote:"thanh toán trước · trừ vào dự án xây dựng trong 30 ngày",badge:"Bước đầu tốt nhất"},
+ {id:"landing_page",tag:"Website",name:"Landing Page Thu Khách Hàng",desc:"Một trang rõ ràng giới thiệu dịch vụ và thu yêu cầu thẳng vào bảng tính và hộp thư của bạn.",items:["Viết nội dung + thiết kế","Biểu mẫu nối Sheets / email","Ảnh chia sẻ + SEO cơ bản","2 vòng chỉnh sửa"],price:"từ US$399",priceNote:"50% để bắt đầu · 5–7 ngày"},
+ {id:"workflow_automation",tag:"Tự động hoá",name:"Xây dựng Tự động hoá Quy trình",desc:"Kết nối công cụ bạn đang dùng: biểu mẫu, CRM, chat, bảng tính, báo cáo. Việc lặp lại tự chạy.",items:["Thu khách & chăm sóc tự động","Báo cáo & nhắc việc tự động","Thu thập nội dung đến xuất bản"],price:"từ US$599",priceNote:"mỗi quy trình · sau rà soát · bảo trì từ US$99/tháng"},
+ {id:"reply_assistant",tag:"Trả lời khách",name:"Trợ lý Trả lời Khách Hàng",desc:"Trả lời câu hỏi thường gặp từ chính FAQ và tài liệu của bạn, thu thông tin khách, chuyển cho người thật khi chưa chắc.",items:["Học từ tài liệu của bạn","Website / Messenger / Zalo","Chuyển người thật, không bịa câu trả lời"],price:"từ US$499",priceNote:"sau rà soát · bảo trì từ US$99/tháng"},
+ {id:"content_engine",tag:"Nội dung",name:"Cỗ máy Nội dung",desc:"Bài đăng đều đặn và bản tin, được nghiên cứu và sản xuất cho bạn mỗi tháng.",items:["12 bài kèm hình / tháng","1 bản tin hoặc tổng hợp tuần","Có bản EN / VI / ZH"],price:"từ US$199/tháng",priceNote:"thanh toán tháng đầu · huỷ bất cứ lúc nào"},
+ {id:"brand_deck",tag:"Thiết kế",name:"Bộ Thương hiệu & Hồ sơ",desc:"Nhận diện khởi đầu gọn gàng và bộ hồ sơ công ty gửi được cho khách và đối tác.",items:["Ý tưởng logo, 3 hướng","Mẫu mạng xã hội","Hồ sơ công ty 10 trang"],price:"từ US$299",priceNote:"50% để bắt đầu · 7 ngày · kiểm tra thương hiệu do bạn thực hiện"}],
+steps:[["Kể vấn đề","Điền biểu mẫu. Hai phút, không cần gọi điện."],
+["Nhận đề xuất văn bản","Phạm vi, giá, thời gian và giai đoạn thanh toán đầu, trong một ngày làm việc."],
+["Thanh toán giai đoạn một","Báo cáo rà soát, đặt cọc, hoặc tháng đầu. Xác nhận thanh toán là bắt đầu."],
+["Duyệt rồi ra mắt","Bạn xem bản thử, chỉnh sửa trong số vòng đã thỏa thuận, thanh toán cuối, bàn giao và bảo trì hàng tháng nếu muốn."]],
+cases:[["Tổng hợp sự kiện cộng đồng hàng tuần","Mỗi tuần, sự kiện tại Đài Loan và Việt Nam được thu thập, phân loại và xuất bản song ngữ, kèm ảnh bìa và phân phối tự động."],
+["Danh thiếp thành chăm sóc khách","Ảnh danh thiếp thành liên hệ đã lưu, hình ảnh lưu trữ và email chào hỏi, kèm thông báo cho chủ sở hữu."],
+["Tin tức thành nội dung","Tin kinh doanh Việt Nam được thu thập hàng ngày, sắp xếp, thành nội dung xuất bản, và hiệu quả được báo cáo mỗi tuần."]],
+pay:[["Báo cáo rà soát","US$99 thanh toán trước. Trừ toàn bộ vào dự án ký trong 30 ngày."],
+["Gói tiêu chuẩn","Đặt cọc 50% để bắt đầu, phần còn lại trước khi giao file cuối hoặc ra mắt. Gồm 2 vòng chỉnh sửa."],
+["Dự án tự động hoá","40% bắt đầu, 40% bản thử, 20% nghiệm thu ra mắt."],
+["Bảo trì / nội dung hàng tháng","Thanh toán trước mỗi tháng. Huỷ tháng sau bất cứ lúc nào."]],
+budgets:["Dưới US$200","US$200–500","US$500–1,500","US$1,500–5,000","Trên US$5,000","Chưa chắc"],
+faq:[["Tôi có cần biết nên tự động hoá gì không?","Không. Đó là việc của báo cáo US$99: chúng tôi xem cách bạn làm việc hôm nay và xếp hạng cơ hội theo thời gian tiết kiệm và chi phí."],
+["Dự án lớn hơn các gói này thì sao?","Cứ ghi trong biểu mẫu. Chúng tôi chia giai đoạn, và mời đối tác phần mềm cho phần vượt quá studio nhỏ, giá thỏa thuận trước khi làm."],
+["Ai sở hữu website, file và tài khoản?","Bạn. Tên miền, công cụ và dữ liệu nằm trên tài khoản của bạn khi có thể, file cuối bàn giao sau thanh toán cuối."],
+["Phản hồi nhanh thế nào?","Trong một ngày làm việc, bằng tiếng Anh, tiếng Việt hoặc tiếng Trung."]]},
+zh:{hero_h:"幫你的團隊每週省下好幾小時的網站、內容與自動化。",
+hero_p:"給小型企業與社群的固定價格方案。範圍寫清楚、分階段付款、每份交付都有人檢查。先從小開始：US$99 盤點報告告訴你先做什麼最划算。",
+hero_btn1:"從 US$99 盤點報告開始",hero_btn2:"看服務",
+t1:"固定價格，範圍清楚",t2:"分階段付款",t3:"EN · Tiếng Việt · 中文",t4:"胡志明市出發，服務全球",
+svc_h:"服務",svc_p:"選一個方案，或告訴我們你的問題，我們建議最小但有用的一步。價格為美元；工具與網域費用由你的帳號支付。",
+how_h:"合作方式",how_p:"不做沒下文的免費諮詢。每個案子都從書面範圍與第一筆付款開始。",
+proof_h:"我們每週都在跑的系統",proof_p:"同一套系統，調整成適合你的生意。",
+pay_h:"分階段付款",pay_p:"你永遠知道下一筆錢買什麼。第一筆付款確認後才開工。",
+form_h:"告訴我們你需要什麼",form_p:"兩分鐘填完。我們在一個工作天內回覆簡短提案與第一階段付款連結。",
+f_name:"你的名字 *",f_email:"Email *",f_company:"公司 / 品牌",f_country:"國家",
+f_service:"服務 *",f_budget:"預算",f_deadline:"希望期限",f_tools:"你正在用的工具",
+f_goal:"你想達成什麼？現在什麼事最慢、最手工？ *",f_links:"連結（網站、社群、範例）",
+form_note:"你的資料只用來回覆這次需求。不寄廣告信、不外流。",
+f_submit:"送出需求",faq_h:"常見問題",
+foot_p:"由 021UP.Org 創辦人 Huanry 提供網站、內容與工作流程自動化。",
+foot_about:"關於 Huanry",
+pick:"選這個",sending:"送出中…",ok:"謝謝，需求已收到。",case:"案件編號",next:"下一步",
+err:"表單暫時送不出去，請直接寄信給我們：",copy:"複製我的需求",
+services:[
+ {id:"audit_report",tag:"從這裡開始",name:"自動化盤點與路線圖",desc:"盤點你現在的流程、排序值得自動化的事，給你一份含真實報價的建置計畫。",items:["流程圖 + 機會排序","建置計畫與固定報價","3 天交付書面報告"],price:"US$99",priceNote:"全額先付 · 30 天內建置可全額折抵",badge:"最佳第一步"},
+ {id:"landing_page",tag:"網站",name:"收名單一頁網站",desc:"一頁講清你的服務，詢問直接進你的試算表與信箱。",items:["文案 + 設計","表單串接 Sheets / email","分享圖 + 基本 SEO","含 2 次修改"],price:"US$399 起",priceNote:"50% 訂金開工 · 5–7 天"},
+ {id:"workflow_automation",tag:"自動化",name:"工作流程自動化建置",desc:"串起你正在用的工具：表單、CRM、聊天、試算表、報表。重複工作自己跑。",items:["名單收集與自動跟進","自動報表與提醒","內容蒐集到發佈"],price:"US$599 起",priceNote:"每條流程 · 盤點後報價 · 維護 US$99/月起"},
+ {id:"reply_assistant",tag:"客戶回覆",name:"客戶回覆助理",desc:"用你自己的 FAQ 與文件回答常見問題、收集名單，不確定時轉真人。",items:["以你的資料為準","網站 / Messenger / Zalo","轉真人，不編造答案"],price:"US$499 起",priceNote:"盤點後建置 · 維護 US$99/月起"},
+ {id:"content_engine",tag:"內容",name:"內容引擎",desc:"每月穩定產出貼文與電子報，研究與製作都幫你做好。",items:["每月 12 篇貼文加圖","1 期電子報或週報整理","可做 EN / VI / ZH 版本"],price:"US$199/月起",priceNote:"首月先付 · 隨時可取消下個月"},
+ {id:"brand_deck",tag:"設計",name:"品牌與簡報包",desc:"乾淨的起步識別，加一份真的能寄給客戶與夥伴的公司簡報。",items:["Logo 概念 3 個方向","社群媒體模板","10 頁公司簡報"],price:"US$299 起",priceNote:"50% 訂金開工 · 7 天 · 商標查核由你負責"}],
+steps:[["告訴我們問題","填表就好，兩分鐘，不用先開會。"],
+["收到書面提案","範圍、價格、時程與第一階段付款，一個工作天內。"],
+["付第一階段，開始做","盤點報告、訂金或首月費用。付款確認就開工。"],
+["檢查後上線","你看預覽、在約定次數內修改、付尾款、交檔，可加月維護。"]],
+cases:[["社群每週活動精選","每週蒐集台灣與越南活動、分類、做成雙語精選並發佈，封面與分發由系統處理。"],
+["名片變跟進","拍一張名片，變成已儲存聯絡人、歸檔圖片與問候信，並通知本人。"],
+["新聞變內容管線","每天蒐集越南商業新聞、整理成可發佈素材，每週回報成效。"]],
+pay:[["盤點報告","US$99 先付。30 天內簽建置，全額折抵。"],
+["標準方案","50% 訂金開工，尾款在交原始檔或上線前付清。含 2 次修改。"],
+["自動化建置","40% 開工、40% 測試版、20% 上線驗收。"],
+["月維護 / 內容","每月先付，下個月隨時可取消。"]],
+budgets:["US$200 以下","US$200–500","US$500–1,500","US$1,500–5,000","US$5,000 以上","還不確定"],
+faq:[["我需要先知道要自動化什麼嗎？","不用。那正是 US$99 盤點報告的工作：看你現在怎麼工作，依省下時間與成本排序機會。"],
+["案子比這些方案大怎麼辦？","寫在表單裡。我們會分階段規劃，超出小工作室範圍的部分找軟體夥伴配合，價格先談好才開工。"],
+["網站、檔案與帳號歸誰？","歸你。網域、工具與資料盡量放在你的帳號，原始檔在尾款後交付。"],
+["回覆速度多快？","一個工作天內，英文、越南文或中文都可以。"]]}
+};
+let lang = "en";
+function render(){
+  const d = T[lang];
+  document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
+  document.querySelectorAll("[data-i]").forEach(el=>{ el.textContent = d[el.dataset.i] || ""; });
+  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on", b.dataset.lang===lang));
+  document.getElementById("cards").innerHTML = d.services.map(s=>`
+    <div class="card ${s.badge?"featured":""}">${s.badge?`<span class="badge">${s.badge}</span>`:""}
+      <span class="tag">${s.tag}</span><h3>${s.name}</h3><p>${s.desc}</p>
+      <ul>${s.items.map(i=>`<li>${i}</li>`).join("")}</ul>
+      <div class="price"><b>${s.price}</b><small>${s.priceNote}</small></div>
+      <button class="btn pick" data-service="${s.id}">${d.pick} →</button>
+    </div>`).join("");
+  document.querySelectorAll(".pick").forEach(b=>b.addEventListener("click",()=>{
+    document.getElementById("serviceSel").value = b.dataset.service;
+    document.getElementById("start").scrollIntoView({behavior:"smooth"});
+  }));
+  document.getElementById("steps").innerHTML = d.steps.map(s=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+  document.getElementById("cases").innerHTML = d.cases.map(c=>`<div class="case"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
+  document.getElementById("paytable").innerHTML = d.pay.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join("");
+  document.getElementById("faq").innerHTML = d.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+  const cur = document.getElementById("serviceSel").value;
+  document.getElementById("serviceSel").innerHTML =
+    d.services.map(s=>`<option value="${s.id}">${s.name} — ${s.price}</option>`).join("") +
+    `<option value="other">Other / Khác / 其他</option>`;
+  if(cur) document.getElementById("serviceSel").value = cur;
+  document.getElementById("budgetSel").innerHTML = d.budgets.map(b=>`<option>${b}</option>`).join("");
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;render();}));
+render();
+
+document.getElementById("intake").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const d = T[lang], btn = document.getElementById("submitBtn"), box = document.getElementById("result");
+  const data = Object.fromEntries(new FormData(e.target).entries());
+  data.language = lang; data.source = "021up-studio-website";
+  btn.disabled = true; btn.textContent = d.sending;
+  box.style.display = "none"; box.className = "";
+  try{
+    const r = await fetch(WEBHOOK,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
+    if(!r.ok) throw new Error("http "+r.status);
+    const j = await r.json();
+    box.innerHTML = `<b>${d.ok}</b><br>${d.case}: <b>${j.caseId||"-"}</b><br>${d.next}: ${j.message||j.nextStep||""}`;
+    box.style.display = "block"; e.target.reset(); render();
+  }catch(err){
+    box.className = "err";
+    box.innerHTML = `${d.err} <a href="mailto:huanry@021up.org">huanry@021up.org</a>
+      <br><button type="button" class="btn ghost" id="copyBtn" style="margin:10px 0 0">${d.copy}</button>`;
+    box.style.display = "block";
+    document.getElementById("copyBtn").addEventListener("click",()=>{
+      navigator.clipboard.writeText(JSON.stringify(data,null,2));
+    });
+  }finally{ btn.disabled=false; btn.textContent=d.f_submit; }
+});
+</script>
+</body>
+</html>
