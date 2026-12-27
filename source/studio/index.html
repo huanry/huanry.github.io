@@ -125,6 +125,19 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
 .lockbox .free{font-size:14px;margin:0 0 8px}
 .lockbox .blur{filter:blur(4px);user-select:none;color:var(--muted);font-size:14px;line-height:1.9;margin:0}
 .lockbox .unlock{margin-top:10px;font-weight:800;color:var(--brand);font-size:14px}
+
+.eyebrow{font-weight:800;color:var(--brand);letter-spacing:.04em;font-size:13.5px;text-transform:uppercase;margin:0 0 12px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.12}
+.pain-h{font-weight:800;margin:26px 0 10px}
+.pains{display:flex;flex-wrap:wrap;gap:10px}
+.pain{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14.5px;font-weight:700;cursor:pointer;transition:all .2s;color:inherit;font-family:inherit}
+.pain:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.micro{color:var(--muted);font-size:13.5px;margin:14px 0 0}
+.sticky-cta{display:none}
+@media(max-width:720px){.sticky-cta{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:50;background:var(--brand);color:#fff;text-align:center;font-weight:800;padding:15px;border-radius:999px;box-shadow:0 14px 34px rgba(14,80,60,.35);text-decoration:none}
+body{padding-bottom:76px}}
+form details{margin-top:6px}
+form summary{cursor:pointer;font-weight:700;color:var(--muted);padding:8px 0}
 </style>
 </head>
 <body>
@@ -140,10 +153,13 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
 <main class="wrap">
   <div class="hero">
     <div>
+    <p class="eyebrow" data-i="eyebrow"></p>
     <h1 data-i="hero_h"></h1>
     <p data-i="hero_p"></p>
     <a class="btn" href="#start" data-i="hero_btn1"></a>
     <a class="btn ghost" href="#services" data-i="hero_btn2"></a>
+    <p class="pain-h" data-i="pain_h"></p><div class="pains" id="pains"></div>
+    <p class="micro" data-i="micro"></p>
     <div class="trust">
       <span data-i="t1"></span><span data-i="t2"></span><span data-i="t3"></span><span data-i="t4"></span>
     </div>
@@ -185,14 +201,16 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
       <div class="fgrid">
         <div><label data-i="f_name"></label><input name="name" required autocomplete="name"></div>
         <div><label data-i="f_email"></label><input name="email" type="email" required autocomplete="email"></div>
-        <div><label data-i="f_company"></label><input name="company" autocomplete="organization"></div>
-        <div><label data-i="f_country"></label><input name="country" autocomplete="country-name"></div>
         <div><label data-i="f_service"></label><select name="service" id="serviceSel" required></select></div>
         <div><label data-i="f_budget"></label><select name="budget" id="budgetSel"></select></div>
+        <div class="full"><label data-i="f_goal"></label><textarea name="goal" rows="4" required></textarea></div>
+        <details class="full"><summary data-i="f_more"></summary><div class="fgrid" style="margin-top:10px">
+        <div><label data-i="f_company"></label><input name="company" autocomplete="organization"></div>
+        <div><label data-i="f_country"></label><input name="country" autocomplete="country-name"></div>
         <div><label data-i="f_deadline"></label><input name="deadline" type="date"></div>
         <div><label data-i="f_tools"></label><input name="tools" placeholder="Google Sheets, Zalo, Notion, WordPress…"></div>
-        <div class="full"><label data-i="f_goal"></label><textarea name="goal" rows="4" required></textarea></div>
         <div class="full"><label data-i="f_links"></label><input name="links" placeholder="https://…"></div>
+        </div></details>
         <input class="hp" name="website" tabindex="-1" autocomplete="off">
       </div>
       <p class="note" data-i="form_note"></p>
@@ -206,6 +224,7 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
     <div id="faq"></div>
   </section>
 </main>
+<a class="sticky-cta" href="#start" data-i="sticky"></a>
 
 <footer><div class="wrap">
   <p><b>021UP Studio</b> · <span data-i="foot_p"></span></p>
@@ -215,8 +234,8 @@ body{background:linear-gradient(180deg,#fbf8f1 0,#f7f5ef 420px)}
 <script>
 const WEBHOOK = "https://n8n.021up.org/webhook/ai-studio-intake";
 const T = {
-en:{hero_h:"Websites, content and automation that save your team hours every week.",
-hero_p:"Fixed-price packages for small businesses and communities. Clear scope, staged payments, and a human who checks every delivery. Start small: tell us the problem, see a free proposal preview, then unlock the full plan for US$49, credited toward the build.",
+en:{eyebrow:"For small businesses & communities · EN · Tiếng Việt · 中文",pain_h:"Sound familiar? Tap one:",pains:[["Enquiries sit unanswered for hours","reply_assistant","Customers message us and wait hours for a reply. We want faster answers and lead capture."],["We copy-paste between forms, sheets and chat","workflow_automation","We copy data between forms, spreadsheets and chat apps by hand every day."],["No website, or enquiries get lost","landing_page","We need a one-page website that collects enquiries into our spreadsheet and inbox."],["No time to post content every week","content_engine","We have no time to post content consistently. We want a weekly content system."]],micro:"Free preview in 1 business day · No call needed · US$49 unlock credited toward the build",sticky:"Get my free preview",hero_h:"Stop losing customers to slow replies and manual work.",
+hero_p:"For small businesses and communities: we build the website, reply assistant and automations that answer faster and save hours every week. Fixed price, staged payments, free preview first.",
 hero_btn1:"Get my free preview",hero_btn2:"See services",
 lock_free:"Free preview: recommended direction · price range · timeline",lock_blur:"Step-by-step execution plan, fixed quote breakdown, deliverables list, materials checklist, risk notes and schedule…",lock_unlock:"Unlock full proposal · US$49 · credited toward the build",showcase_h:"What I can build for you",showcase_p:"Fixed-price packages. Tap one to see details and start.",chip1:"New lead captured",chip2:"Weekly report sent",
 stats:[["100+","events organised"],["3,000+","attendees reached"],["9+","years in community & marketing"],["3","languages: EN · VI · ZH"]],
@@ -227,7 +246,7 @@ how_h:"How it works",how_p:"No free consulting calls that go nowhere. Every proj
 proof_h:"Systems we already run every week",proof_p:"The same systems, adapted to your business.",
 pay_h:"Staged payments",pay_p:"You always know what the next payment buys. Work starts after the first payment is confirmed.",
 form_h:"Tell us what you need",form_p:"Two minutes. We reply within one business day with a short proposal and a payment link for the first stage.",
-f_name:"Your name *",f_email:"Email *",f_company:"Company / brand",f_country:"Country",
+f_more:"More details (optional)",f_name:"Your name *",f_email:"Email *",f_company:"Company / brand",f_country:"Country",
 f_service:"Service *",f_budget:"Budget",f_deadline:"Ideal deadline",f_tools:"Tools you already use",
 f_goal:"What do you want to achieve? What is slow or manual today? *",f_links:"Links (website, social, examples)",
 form_note:"Your details are only used to reply to this request. No spam, no sharing.",
@@ -259,8 +278,8 @@ faq:[["Do I need to know what to automate?","No. That is what the free preview i
 ["What if my project is bigger than these packages?","Tell us in the form. We will scope it in stages, and bring in a software partner for parts beyond a small studio, with prices agreed before work starts."],
 ["Who owns the website, files and accounts?","You do. Domains, tools and data stay on your accounts wherever possible, and final files are handed over after final payment."],
 ["How fast do you reply?","Within one business day, in English, Vietnamese or Chinese."]]},
-vi:{hero_h:"Website, nội dung và tự động hoá giúp đội của bạn tiết kiệm nhiều giờ mỗi tuần.",
-hero_p:"Gói giá cố định cho doanh nghiệp nhỏ và cộng đồng. Phạm vi rõ ràng, thanh toán theo giai đoạn, và luôn có người kiểm tra trước khi bàn giao. Bắt đầu nhỏ: kể vấn đề, xem trước đề xuất miễn phí, rồi mở khóa kế hoạch đầy đủ với US$49, trừ vào dự án.",
+vi:{eyebrow:"Cho doanh nghiệp nhỏ & cộng đồng · EN · Tiếng Việt · 中文",pain_h:"Nghe quen không? Chạm vào một mục:",pains:[["Khách hỏi mà chờ hàng giờ mới được trả lời","reply_assistant","Khách nhắn tin và chờ hàng giờ. Chúng tôi muốn trả lời nhanh hơn và thu thập khách tiềm năng."],["Copy-paste giữa biểu mẫu, bảng tính và chat","workflow_automation","Chúng tôi copy dữ liệu giữa biểu mẫu, bảng tính và ứng dụng chat bằng tay mỗi ngày."],["Chưa có website, hoặc yêu cầu bị thất lạc","landing_page","Chúng tôi cần website một trang thu thập yêu cầu vào bảng tính và hộp thư."],["Không có thời gian đăng nội dung mỗi tuần","content_engine","Chúng tôi không có thời gian đăng nội dung đều đặn. Muốn hệ thống nội dung hàng tuần."]],micro:"Xem trước miễn phí trong 1 ngày làm việc · Không cần gọi điện · US$49 mở khóa trừ vào dự án",sticky:"Xem trước miễn phí",hero_h:"Đừng để khách rời đi vì trả lời chậm và làm tay quá nhiều.",
+hero_p:"Cho doanh nghiệp nhỏ và cộng đồng: chúng tôi làm website, trợ lý trả lời và tự động hoá giúp bạn phản hồi nhanh hơn, tiết kiệm nhiều giờ mỗi tuần. Giá cố định, trả theo giai đoạn, xem trước miễn phí.",
 hero_btn1:"Xem trước miễn phí",hero_btn2:"Xem dịch vụ",
 lock_free:"Xem trước miễn phí: hướng đề xuất · khoảng giá · thời gian",lock_blur:"Kế hoạch thực hiện từng bước, bảng báo giá cố định, danh sách bàn giao, tài liệu cần chuẩn bị, rủi ro và lịch trình…",lock_unlock:"Mở khóa đề xuất đầy đủ · US$49 · trừ vào dự án",showcase_h:"Tôi có thể làm gì cho bạn",showcase_p:"Gói giá cố định. Chạm vào để xem chi tiết và bắt đầu.",chip1:"Khách mới đã ghi nhận",chip2:"Báo cáo tuần đã gửi",
 stats:[["100+","sự kiện đã tổ chức"],["3,000+","người tham dự"],["9+","năm cộng đồng & marketing"],["3","ngôn ngữ: EN · VI · ZH"]],
@@ -271,7 +290,7 @@ how_h:"Cách làm việc",how_p:"Không tư vấn miễn phí kéo dài. Mỗi d
 proof_h:"Hệ thống chúng tôi đang vận hành mỗi tuần",proof_p:"Cùng hệ thống đó, điều chỉnh cho doanh nghiệp của bạn.",
 pay_h:"Thanh toán theo giai đoạn",pay_p:"Bạn luôn biết khoản thanh toán tiếp theo mua điều gì. Công việc bắt đầu sau khi xác nhận thanh toán đầu tiên.",
 form_h:"Cho chúng tôi biết bạn cần gì",form_p:"Hai phút. Chúng tôi phản hồi trong một ngày làm việc với đề xuất ngắn và liên kết thanh toán cho giai đoạn đầu.",
-f_name:"Tên của bạn *",f_email:"Email *",f_company:"Công ty / thương hiệu",f_country:"Quốc gia",
+f_more:"Thêm chi tiết (không bắt buộc)",f_name:"Tên của bạn *",f_email:"Email *",f_company:"Công ty / thương hiệu",f_country:"Quốc gia",
 f_service:"Dịch vụ *",f_budget:"Ngân sách",f_deadline:"Hạn mong muốn",f_tools:"Công cụ bạn đang dùng",
 f_goal:"Bạn muốn đạt điều gì? Việc gì đang chậm hoặc làm thủ công? *",f_links:"Liên kết (website, mạng xã hội, ví dụ)",
 form_note:"Thông tin chỉ dùng để phản hồi yêu cầu này. Không spam, không chia sẻ.",
@@ -303,8 +322,8 @@ faq:[["Tôi có cần biết nên tự động hoá gì không?","Không. Đó l
 ["Dự án lớn hơn các gói này thì sao?","Cứ ghi trong biểu mẫu. Chúng tôi chia giai đoạn, và mời đối tác phần mềm cho phần vượt quá studio nhỏ, giá thỏa thuận trước khi làm."],
 ["Ai sở hữu website, file và tài khoản?","Bạn. Tên miền, công cụ và dữ liệu nằm trên tài khoản của bạn khi có thể, file cuối bàn giao sau thanh toán cuối."],
 ["Phản hồi nhanh thế nào?","Trong một ngày làm việc, bằng tiếng Anh, tiếng Việt hoặc tiếng Trung."]]},
-zh:{hero_h:"幫你的團隊每週省下好幾小時的網站、內容與自動化。",
-hero_p:"給小型企業與社群的固定價格方案。範圍寫清楚、分階段付款、每份交付都有人檢查。先從小開始：告訴我們問題，先看免費提案預覽，想看完整計畫再用 US$49 解鎖，執行時全額折抵。",
+zh:{eyebrow:"給小型企業與社群 · EN · Tiếng Việt · 中文",pain_h:"這是你嗎？點一個：",pains:[["客戶詢問等好幾小時沒人回","reply_assistant","客戶傳訊息要等好幾小時才有人回。我們想回覆更快，並收集名單。"],["表單、試算表、聊天軟體之間複製貼上","workflow_automation","我們每天手動在表單、試算表和聊天軟體之間複製資料。"],["沒有網站，或詢問常常漏掉","landing_page","我們需要一個收名單的一頁網站，詢問直接進試算表與信箱。"],["沒時間每週發內容","content_engine","我們沒時間穩定發內容，想要每週自動產出的內容系統。"]],micro:"1 個工作天內免費預覽 · 不用先開會 · US$49 解鎖執行全額折抵",sticky:"先看免費預覽",hero_h:"別再因為回覆太慢、手工作業，流失客戶。",
+hero_p:"給小型企業與社群：我們做網站、回覆助理與自動化，讓你回覆更快、每週省下好幾小時。固定價格、分階段付款、先看免費預覽。",
 hero_btn1:"先看免費預覽",hero_btn2:"看服務",
 lock_free:"免費預覽：建議方向 · 價格區間 · 時程",lock_blur:"逐步執行計畫、固定報價明細、交付清單、需備資料、風險說明與排程……",lock_unlock:"解鎖完整提案 · US$49 · 執行時全額折抵",showcase_h:"我可以幫你做這些案子",showcase_p:"固定價格方案，點任一項看細節、直接開始。",chip1:"新名單已收集",chip2:"週報已寄出",
 stats:[["100+","場活動經驗"],["3,000+","位參與者"],["9+","年社群與行銷"],["3","種語言 EN · VI · ZH"]],
@@ -315,7 +334,7 @@ how_h:"合作方式",how_p:"不做沒下文的免費諮詢。每個案子都從�
 proof_h:"我們每週都在跑的系統",proof_p:"同一套系統，調整成適合你的生意。",
 pay_h:"分階段付款",pay_p:"你永遠知道下一筆錢買什麼。第一筆付款確認後才開工。",
 form_h:"告訴我們你需要什麼",form_p:"兩分鐘填完。我們在一個工作天內回覆簡短提案與第一階段付款連結。",
-f_name:"你的名字 *",f_email:"Email *",f_company:"公司 / 品牌",f_country:"國家",
+f_more:"補充資料（選填）",f_name:"你的名字 *",f_email:"Email *",f_company:"公司 / 品牌",f_country:"國家",
 f_service:"服務 *",f_budget:"預算",f_deadline:"希望期限",f_tools:"你正在用的工具",
 f_goal:"你想達成什麼？現在什麼事最慢、最手工？ *",f_links:"連結（網站、社群、範例）",
 form_note:"你的資料只用來回覆這次需求。不寄廣告信、不外流。",
@@ -407,6 +426,14 @@ document.getElementById("showcase").innerHTML = `<h3>${d.showcase_h}</h3><p clas
     `<option value="other">Other / Khác / 其他</option>`;
   if(cur) document.getElementById("serviceSel").value = cur;
   document.getElementById("budgetSel").innerHTML = d.budgets.map(b=>`<option>${b}</option>`).join("");
+
+  document.getElementById("pains").innerHTML = d.pains.map((x,i)=>`<button type="button" class="pain" data-pain="${i}">${x[0]}</button>`).join("");
+  document.querySelectorAll(".pain").forEach(b=>b.addEventListener("click",()=>{
+    const x=T[lang].pains[+b.dataset.pain];
+    document.getElementById("serviceSel").value=x[1];
+    document.querySelector('[name="goal"]').value=x[2];
+    document.getElementById("start").scrollIntoView({behavior:"smooth"});
+  }));
   document.getElementById("stats").innerHTML = d.stats.map(x=>`<div class="stat"><b data-count="${x[0]}">0</b><span>${x[1]}</span></div>`).join("");
   document.getElementById("pipe").innerHTML = d.pipe.map((n,i)=>`${i?'<span class="arr">→</span>':''}<span class="node">${n}</span>`).join("");
   observeReveals(); runCounters();
